@@ -49,7 +49,7 @@ export default function CategoryDescriptionData({
         )}
 
         {categoryDescription?.Ads?.[1]?.LinkURL && (
-          <div className="bg-white rounded-lg p-4 shadow-md">
+          <div className="bg-white dark:bg-white rounded-lg p-4 shadow-md">
             <div className="flex items-center gap-2 mb-2">
               {/*    <img src="/community.svg" alt="" /> */}
               <p className="main-color">SECTION SPONSORED BY</p>
