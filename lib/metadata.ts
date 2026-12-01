@@ -1,33 +1,47 @@
 import type { Metadata } from "next"
+import { DEFAULT_OG_IMAGE, SITE_NAME, absoluteUrl } from "./site"
 
 interface ShareMetadataProps {
   title: string
   description?: string
   image?: string
+  /** Path of the page (e.g. `/blog/my-post`). Used for og:url and the canonical link. */
   url?: string
+  type?: "website" | "article"
+  publishedTime?: string
+  modifiedTime?: string
+  authors?: string[]
+  tags?: string[]
+  /** Keep the page out of search results (drafts, previews). */
+  noIndex?: boolean
 }
-
-// const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL!;
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://joinfost.io"
 
 export default function ShareMetadata({
   title,
   description = "",
-  image = "/social.png",
-  url = "",
+  image = DEFAULT_OG_IMAGE,
+  url = "/",
+  type = "website",
+  publishedTime,
+  modifiedTime,
+  authors,
+  tags,
+  noIndex = false,
 }: ShareMetadataProps): Metadata {
-  const fullUrl = new URL(url, SITE_URL).toString()
-  const fullImageUrl = new URL(image, SITE_URL).toString()
+  const fullUrl = absoluteUrl(url)
+  const fullImageUrl = absoluteUrl(image || DEFAULT_OG_IMAGE)
 
   return {
     title,
     description,
+    alternates: { canonical: fullUrl },
+    ...(noIndex && { robots: { index: false, follow: false } }),
 
     openGraph: {
       title,
       description,
       url: fullUrl,
-      type: "website",
+      siteName: SITE_NAME,
       images: [
         {
           url: fullImageUrl,
@@ -36,6 +50,9 @@ export default function ShareMetadata({
           alt: title,
         },
       ],
+      ...(type === "article"
+        ? { type: "article", publishedTime, modifiedTime, authors, tags }
+        : { type: "website" }),
     },
 
     twitter: {

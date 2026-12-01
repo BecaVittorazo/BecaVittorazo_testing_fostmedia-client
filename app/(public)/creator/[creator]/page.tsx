@@ -8,15 +8,25 @@ interface PageProps {
   params: Promise<{ creator: string }>
 }
 
+// "mark-boyd" / "mark%20boyd" -> "Mark Boyd"
+const displayName = (slug: string) =>
+  decodeURIComponent(slug)
+    .replace(/[-_]+/g, " ")
+    .replace(/\b\w/g, (c) => c.toUpperCase())
+
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { creator } = await params
+  const name = displayName(creator)
 
   return createShareMetadata({
-    title: creator,
-    description: `Articles and insights by ${creator} on FOST Media.`,
+    title: name,
+    description: `Articles and insights by ${name} on FOST Media.`,
     url: `/creator/${creator}`,
+    // The bio below is hard-coded for every creator, so these pages would be
+    // duplicate content. Keep them out of the index until bios come from the CMS.
+    noIndex: true,
   })
 }
 
@@ -30,7 +40,7 @@ const AuthorProfile = async ({ params }: PageProps) => {
         <div className="flex-shrink-0">
           <img
             src="/avatar.jpg" // Replace with the actual image source
-            alt={creator}
+            alt={displayName(creator)}
             className="w-48 h-48 md:w-84 md:h-84 object-cover rounded-2xl"
           />
         </div>
@@ -41,7 +51,7 @@ const AuthorProfile = async ({ params }: PageProps) => {
           <div className="flex flex-col sm:flex-row justify-between items-start gap-4">
             <div>
               <h1 className="text-white text-3xl font-bold tracking-tight">
-                {creator || "Mark Boyd"}
+                {displayName(creator) || "Mark Boyd"}
               </h1>
               <p className="text-[#f97316] text-sm font-medium mt-1.5">
                 Contributing Writer · Platformable director

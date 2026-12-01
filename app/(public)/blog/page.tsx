@@ -1,13 +1,13 @@
 import React from "react"
 import type { Metadata } from "next"
-import MainPageFeaturedPost from "../../components/MainPageFeaturedPost"
+import { dehydrate, HydrationBoundary } from "@tanstack/react-query"
 import LatestArticles from "../../components/LatestArticlesX"
-import BackToBlogBtn from "../../components/BackToBlogBtn"
-import LogoCarousel from "../../components/LogoCarousel"
 import createShareMetadata from "@/lib/metadata"
+import getServerQueryClient from "@/lib/getQueryClient"
 import getPosts from "@/utils/getPosts"
 
-import NewsletterBanner from "@/app/components/NewsletterBanner"
+// Re-render every 5 minutes so new articles reach the server HTML (and crawlers).
+export const revalidate = 300
 
 export const metadata: Metadata = createShareMetadata({
   title: "Blog",
@@ -16,13 +16,24 @@ export const metadata: Metadata = createShareMetadata({
   url: "/blog",
 })
 
-export default function page() {
+const LIMIT = 9
+
+export default async function page() {
+  const queryClient = getServerQueryClient()
+
+  // Same key and fetcher as LatestArticlesX (section="blog", page="blog") so
+  // the first page of articles is in the server HTML.
+  await queryClient.prefetchInfiniteQuery({
+    queryKey: ["posts", "blog", LIMIT, []],
+    queryFn: ({ pageParam }) =>
+      getPosts("blog", LIMIT, pageParam as number, [], false),
+    initialPageParam: 1,
+  })
+
   return (
-    <>
-      <div className="">
-        <LatestArticles section="blog" page="blog" limit={9} />
-        {/*         <NewsletterBanner /> */}
-      </div>
-    </>
+    <HydrationBoundary state={dehydrate(queryClient)}>
+      <h1 className="sr-only">FOST Media Blog</h1>
+      <LatestArticles section="blog" page="blog" limit={LIMIT} />
+    </HydrationBoundary>
   )
 }

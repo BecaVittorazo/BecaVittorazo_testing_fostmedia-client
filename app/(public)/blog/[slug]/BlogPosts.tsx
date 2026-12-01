@@ -1,11 +1,11 @@
 "use client"
 
-import React, { Suspense, useEffect, useMemo, useRef } from "react"
+import React, { Suspense, useEffect, useRef } from "react"
 import BackToBlogBtn from "@/app/components/BackToBlogBtn"
 import BackToBlogFooter from "@/app/components/BackToBlogFooter"
 import LatestArticles from "@/app/components/LatestArticlesX"
 import Tag from "@/app/components/Tag"
-import { getPostsBySlug, getRelatedPosts } from "@/utils/getPosts"
+import { getRelatedPosts } from "@/utils/getPosts"
 import { useQuery } from "@tanstack/react-query"
 import Image from "next/image"
 import Link from "next/link"
@@ -13,7 +13,8 @@ import calculateReadTime from "@/utils/calculateReadTime"
 import ShareWidget from "@/app/components/Share"
 import SponsorCarousel from "@/app/components/LogoCarousel"
 
-import { addHeadingIds } from "@/lib/toc"
+import type { TocItem } from "@/lib/toc"
+import type { PostDetail } from "@/utils/blogTypes"
 import TableOfContents from "@/app/components/TableOfContents"
 import Loader from "@/app/components/Loader"
 import NewsletterBanner from "@/app/components/NewsletterBanner"
@@ -21,10 +22,9 @@ import LatestArticlesHorizontalCard from "@/app/components/LatestArticlesHorizon
 import AuthorAvatar from "@/app/components/AuthorAvatar"
 
 interface Props {
-  params: Promise<{
-    slug: string
-  }>
-  status: "draft" | "published"
+  post: PostDetail
+  html: string
+  toc: TocItem[]
 }
 
 export type SectionBadgeProps = {
@@ -35,15 +35,13 @@ export type SectionBadgeProps = {
 export const sectionBadge = ({ icon, label }: SectionBadgeProps) => (
   <div className="flex w-fit items-center gap-3 mb-4 default-tag-bg ">
     <div>
-      <img src={icon} alt="big-stories-icon" width="18" />
+      <img src={icon} alt="" aria-hidden="true" width="18" />
     </div>
     <span className="text-sm uppercase text-white tracking-wider">{label}</span>
   </div>
 )
 
-export default function BlogPosts({ params, status }: Props) {
-  const { slug } = React.use(params)
-
+export default function BlogPosts({ post, html, toc }: Props) {
   const relatedPostsQuery = useQuery({
     queryKey: ["relatedPosts"],
     queryFn: getRelatedPosts,
@@ -55,23 +53,6 @@ export default function BlogPosts({ params, status }: Props) {
   const relatedPosts = relatedPostsQuery.data?.posts || []
 
   const articleRef = useRef<HTMLDivElement>(null)
-
-  const {
-    data: postsBySlug,
-    isPending,
-    isError,
-  } = useQuery({
-    queryKey: ["postsBySlug", slug, status],
-    queryFn: () => getPostsBySlug(slug, status),
-    staleTime: 0,
-    gcTime: 0,
-    refetchOnMount: "always",
-  })
-
-  const { html, toc } = useMemo(
-    () => addHeadingIds(postsBySlug?.[0]?.Content || ""),
-    [postsBySlug],
-  )
 
   useEffect(() => {
     if (!html || !window.location.hash) return
@@ -95,25 +76,7 @@ export default function BlogPosts({ params, status }: Props) {
     }
   }, [html])
 
-  if (isPending) {
-    return (
-      <div className="flex justify-center items-center h-screen">
-        <Loader />
-      </div>
-    )
-  }
-
-  if (isError || !postsBySlug) {
-    return <div className="text-white">Failed to load posts.</div>
-  }
-
-  if (postsBySlug.length === 0) {
-    return <div className="text-white">No posts found.</div>
-  }
-
-  const post = postsBySlug[0]
-
-  const advertisement = post?.Ads || null
+  const advertisement = post?.Ads || []
 
   return (
     <section id="blog-post">
@@ -165,7 +128,9 @@ export default function BlogPosts({ params, status }: Props) {
                     post?.Featured_Image?.url ||
                     `https://dummyimage.com/1920x1080/000/fff&text=FOST`
                   }
-                  alt={slug}
+                  alt={
+                    post?.Featured_Image?.alternativeText || post?.Title || ""
+                  }
                   className="object-cover w-full h-full"
                 />
               </div>

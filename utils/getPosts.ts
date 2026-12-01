@@ -105,7 +105,8 @@ const getIndustryPosts = async () => {
   return posts?.data
 }
 
-const getPostsBySlug = async (
+// Wrapped in React `cache` so generateMetadata and the page share one request.
+const getPostsBySlug = cache(async (
   slug: string,
   status: "draft" | "published" = "published",
 ) => {
@@ -157,11 +158,17 @@ const getPostsBySlug = async (
     .sort((a: Ad, b: Ad) => (b.Priority ?? 0) - (a.Priority ?? 0))
 
   return data
-}
+})
 
-const getIndustryBySlug = async (slug: string) => {
+const getIndustryBySlug = cache(async (slug: string) => {
+  const params = new URLSearchParams({
+    "filters[Slug][$eq]": slug,
+    "populate[Featured_Image]": "true",
+    "populate[categories]": "true",
+    "populate[authors][populate]": "Avatar",
+  })
   const response = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/industries?filters[Slug][$eq]=${slug}&populate[Featured_Image]=true&populate[categories]=true&populate[authors][populate]=Avatar`,
+    `${process.env.NEXT_PUBLIC_API_URL}/industries?${params.toString()}`,
     {
       cache: "no-store",
     },
@@ -169,6 +176,40 @@ const getIndustryBySlug = async (slug: string) => {
   const posts = await response.json()
 
   return posts?.data
+})
+
+type SlugEntry = { Slug: string; updatedAt?: string; publishedAt?: string }
+
+// Every published slug in a collection, for the sitemap. Pages through the API
+// 100 entries at a time.
+const getAllSlugs = async (
+  collection: "posts" | "industries",
+): Promise<SlugEntry[]> => {
+  const entries: SlugEntry[] = []
+  let page = 1
+  let pageCount = 1
+
+  do {
+    const params = new URLSearchParams({
+      "fields[0]": "Slug",
+      "fields[1]": "updatedAt",
+      "fields[2]": "publishedAt",
+      "pagination[pageSize]": "100",
+      "pagination[page]": String(page),
+      sort: "publishedAt:desc",
+    })
+    const response = await fetch(
+      `${process.env.NEXT_PUBLIC_API_URL}/${collection}?${params.toString()}`,
+      { next: { revalidate: 3600 } },
+    )
+    if (!response.ok) break
+    const json = await response.json().catch(() => null)
+    entries.push(...((json?.data ?? []) as SlugEntry[]))
+    pageCount = json?.meta?.pagination?.pageCount ?? 1
+    page++
+  } while (page <= pageCount)
+
+  return entries.filter((e) => e?.Slug)
 }
 
 const getVideos = async () => {
@@ -199,6 +240,7 @@ const getRelatedPosts = async () => {
 }
 
 export {
+  getAllSlugs,
   getHomepageAds,
   getPostsBySlug,
   getVideos,

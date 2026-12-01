@@ -8,14 +8,15 @@ import LogoCarousel from "./components/LogoCarousel"
 import TheBigStories from "./components/TheBigStories"
 import Marquee from "./components/Marquee"
 
-import {
-  dehydrate,
-  HydrationBoundary,
-  QueryClient,
-} from "@tanstack/react-query"
+import { dehydrate, HydrationBoundary } from "@tanstack/react-query"
 import FostLogoMarquee from "./components/FostLogoMarquee"
 import NewsletterBanner from "./components/NewsletterBanner"
-import getPosts, { getIndustryPosts } from "@/utils/getPosts"
+import getPosts, {
+  getFeaturedPosts,
+  getHomepageAds,
+} from "@/utils/getPosts"
+import getServerQueryClient from "@/lib/getQueryClient"
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "@/lib/site"
 //import MainPageFeaturedPost from "./components/MainPageFeaturedPost"
 import Posts from "./components/Posts"
 import { Metadata } from "next"
@@ -25,41 +26,47 @@ import NewsletterSection from "./components/NewsletterSection"
 import VideoCarousel from "./components/VideoCarousel"
 import Resources from "./components/Resources"
 
+// Re-render every 5 minutes so new articles reach the server HTML (and crawlers).
+export const revalidate = 300
+
 export async function generateMetadata(): Promise<Metadata> {
   return createShareMetadata({
-    title: "FOSTBeat - Tracking the Future of Software",
-    description:
-      "FOSTBeat is a clear signal for digital business decision-makers who need to hear from a trusted source on what is happening in the software industry and how to prepare for the future.",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
     url: "/",
-    image: "/social.png",
   })
 }
 
 export default async function Home() {
-  const queryClient = new QueryClient()
+  const queryClient = getServerQueryClient()
 
-  await queryClient.prefetchQuery({
-    queryKey: ["posts"],
-    queryFn: () => getPosts("home"),
-  })
-
-  await queryClient.prefetchQuery({
-    queryKey: ["industryPosts"],
-    queryFn: getIndustryPosts,
-  })
-
-  const metadata = createShareMetadata({
-    title: "FOSTBeat - Tracking the Future of Software",
-    description:
-      "FOSTBeat is a clear signal for digital business decision-makers who need to hear from a trusted source on what is happening in the software industry and how to prepare for the future.",
-    url: "https://joinfost.io",
-    image: "/social.png",
-  })
+  // Keys and fetchers must match the client components below so the
+  // prefetched articles are hydrated into the server HTML.
+  await Promise.all([
+    // TheBigStories section="blog" page="home" limit={3}
+    queryClient.prefetchInfiniteQuery({
+      queryKey: ["posts", "home", 3],
+      queryFn: () => getFeaturedPosts(),
+      initialPageParam: 1,
+    }),
+    // LatestArticles section="blog" page="home" limit={5}
+    queryClient.prefetchInfiniteQuery({
+      queryKey: ["posts", "home", 5],
+      queryFn: ({ pageParam }) =>
+        getPosts("home", 5, pageParam as number, [], true),
+      initialPageParam: 1,
+    }),
+    queryClient.prefetchQuery({
+      queryKey: ["homepageAds"],
+      queryFn: getHomepageAds,
+    }),
+  ])
 
   return (
     <section className="bg-[#FEE0D0]">
       {" "}
       <HydrationBoundary state={dehydrate(queryClient)}>
+        <h1 className="sr-only">{DEFAULT_TITLE}</h1>
         {/*  <MainPageFeaturedPost section="blog" page="home" /> */}
         <Marquee />
         <TheBigStories section="blog" page="home" limit={3} />

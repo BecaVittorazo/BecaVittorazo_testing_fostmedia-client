@@ -1,73 +1,34 @@
 "use client"
 
-import React, { useEffect, useMemo } from "react"
+import React, { useEffect } from "react"
 import BackToBlogBtn from "@/app/components/BackToBlogBtn"
 import BackToBlogFooter from "@/app/components/BackToBlogFooter"
 import LatestArticles from "@/app/components/LatestArticlesX"
 import Tag from "@/app/components/Tag"
-import { getPostsBySlug, getIndustryBySlug } from "@/utils/getPosts"
-import { useQuery } from "@tanstack/react-query"
 import Image from "next/image"
 import Link from "next/link"
 import calculateReadTime from "@/utils/calculateReadTime"
 import ShareWidget from "@/app/components/Share"
 import SponsorCarousel from "@/app/components/LogoCarousel"
 
-import { addHeadingIds } from "@/lib/toc"
+import type { TocItem } from "@/lib/toc"
+import type { PostDetail } from "@/utils/blogTypes"
 import TableOfContents from "@/app/components/TableOfContents"
-import Loader from "@/app/components/Loader"
 import NewsletterBanner from "@/app/components/NewsletterBanner"
 import AuthorAvatar from "@/app/components/AuthorAvatar"
 
 interface Props {
-  params: Promise<{
-    slug: string
-  }>
+  post: PostDetail
+  html: string
+  toc: TocItem[]
 }
 
-export default function IndustryPost({ params }: Props) {
-  const { slug } = React.use(params)
-
-  const {
-    data: posts,
-    isPending,
-    isError,
-  } = useQuery({
-    queryKey: ["IndustryBySlug", slug],
-    queryFn: () => getIndustryBySlug(slug),
-    staleTime: 0,
-    gcTime: 0,
-    refetchOnMount: "always",
-  })
-
-  const { html, toc } = useMemo(
-    () => addHeadingIds(posts?.[0]?.Content || ""),
-    [posts],
-  )
-
+export default function IndustryPost({ post, html, toc }: Props) {
   useEffect(() => {
     if (!html || !window.location.hash) return
     const id = decodeURIComponent(window.location.hash.slice(1))
     document.getElementById(id)?.scrollIntoView()
   }, [html])
-
-  if (isPending) {
-    return (
-      <div className="flex justify-center items-center h-screen">
-        <Loader />
-      </div>
-    )
-  }
-
-  if (isError || !posts) {
-    return <div className="text-white">Failed to load posts.</div>
-  }
-
-  if (posts.length === 0) {
-    return <div className="text-white">No posts found.</div>
-  }
-
-  const post = posts[0]
 
   return (
     <section id="blog-post">
@@ -80,7 +41,7 @@ export default function IndustryPost({ params }: Props) {
                 section="industry"
               />
               <h1 className="text-black text-base leading-10 my-5 font-bold">
-                {post?.Title || "FOST "}
+                {post?.Title || post?.title || "FOST"}
               </h1>
 
               <div className="flex gap-x-2 items-center">
@@ -118,7 +79,9 @@ export default function IndustryPost({ params }: Props) {
                     post?.Featured_Image?.url ||
                     `https://dummyimage.com/1920x1080/000/fff&text=FOST`
                   }
-                  alt={slug}
+                  alt={
+                    post?.Featured_Image?.alternativeText || post?.Title || post?.title || ""
+                  }
                   className="object-cover w-full h-full"
                 />
               </div>
@@ -134,7 +97,7 @@ export default function IndustryPost({ params }: Props) {
           <section id="blog-post-sidebar" className="bg-[#0B182F] sticky top-0">
             <div className="sticky  p-8 sticky top-0">
               {toc.length > 1 && (
-                <TableOfContents items={toc} title={post?.Title || ""} />
+                <TableOfContents items={toc} title={post?.Title || post?.title || ""} />
               )}
 
               {/* ADDS SECTION */}
