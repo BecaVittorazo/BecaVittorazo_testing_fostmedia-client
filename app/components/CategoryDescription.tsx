@@ -11,9 +11,9 @@ export default function CategoryDescriptionData({
 }) {
   return (
     <div className="mx-auto max-w-screen-xl">
-      <h1 className="text-2xl font-bold mb-4 text-[#FC6200]">
+      <h2 className="text-2xl font-bold mb-4 text-[#FC6200]">
         {categoryDescription ? categoryDescription?.Title?.toUpperCase() : "AI"}
-      </h1>
+      </h2>
       {categoryDescription?.Heading && (
         <h3 className="text-lg font-bold">{categoryDescription?.Heading}</h3>
       )}

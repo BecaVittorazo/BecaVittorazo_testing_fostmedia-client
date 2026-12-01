@@ -28,9 +28,9 @@ const RoadmapCaards = () => {
     <div className=" bg-[#0F2E58] py-20 px-6  flex flex-col items-center">
       {/* Header Section */}
       <div className="text-center mb-12">
-        <h1 className="text-white text-4xl md:text-5xl font-bold mb-4">
+        <h2 className="text-white text-4xl md:text-5xl font-bold mb-4">
           Three questions. One roadmap.
-        </h1>
+        </h2>
         <h3 className="text-white  font-light tracking-wide">
           From where AI on APIs is working today to what changes by 2027.
         </h3>

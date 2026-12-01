@@ -81,3 +81,26 @@ export interface ArticleResponse {
   data: Article[]
   meta: Meta
 }
+
+// Single post/industry entry as rendered on the article pages.
+export interface PostAuthor {
+  Name?: string
+  Lastname?: string
+  Role?: string
+  Company?: string
+  Avatar?: { url?: string } | null
+}
+
+export interface PostDetail {
+  id?: number
+  Title?: string
+  /** Industry entries use lowercase `title`. */
+  title?: string
+  Slug?: string
+  Excerpt?: string
+  Content?: string
+  Featured_Image?: { url?: string; alternativeText?: string | null } | null
+  categories?: { Title: string }[]
+  authors?: PostAuthor | null
+  Ads?: unknown[]
+}

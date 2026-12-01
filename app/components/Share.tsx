@@ -1,5 +1,5 @@
 "use client"
-import { useMemo, useState } from "react"
+import { useState } from "react"
 import { FaLinkedinIn, FaBluesky } from "react-icons/fa6"
 import { FiShare2, FiCopy, FiMail, FiCheck } from "react-icons/fi"
 
@@ -17,20 +17,26 @@ type SectionBadgeProps = {
 export const sectionBadge = ({ icon, label }: SectionBadgeProps) => (
   <div className="flex w-fit items-center gap-3  bg-[#FC6200] px-5 py-2 rounded-full">
     <div>
-      <img src={icon} alt="big-stories-icon" width="18" />
+      <img src={icon} alt="" aria-hidden="true" width="18" />
     </div>
     <span className="text-sm uppercase text-white tracking-wider">{label}</span>
   </div>
 )
 
 export default function ShareWidget({
-  url = window!.location!.href!,
-  title = document.title,
+  url: urlProp,
+  title: titleProp,
   section,
 }: ShareProps) {
   const [copied, setCopied] = useState(false)
 
+  // Read window/document only inside click handlers: this component is
+  // server-rendered, where neither exists.
+  const getUrl = () => urlProp || window.location.href
+  const getTitle = () => titleProp || document.title
+
   const shareToLinkedIn = () => {
+    const url = getUrl()
     const linkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
       url,
     )}`
@@ -38,6 +44,8 @@ export default function ShareWidget({
     window.open(linkedInUrl, "_blank", "noopener,noreferrer")
   }
   const shareToBluesky = () => {
+    const url = getUrl()
+    const title = getTitle()
     const text = `${title} ${url}`
 
     window.open(
@@ -48,6 +56,7 @@ export default function ShareWidget({
   }
 
   const copyLink = async () => {
+    const url = getUrl()
     try {
       await navigator.clipboard.writeText(url)
       setCopied(true)
@@ -61,35 +70,13 @@ export default function ShareWidget({
   }
 
   const shareByEmail = () => {
-    if (typeof window !== "undefined") {
-      window.location.href! = `mailto:?subject=${encodedTitle}&body=${encodeURIComponent(
-        `${title}\n\n${url}`,
-      )}`
-    }
+    const url = getUrl()
+    const title = getTitle()
+    window.location.href = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(
+      `${title}\n\n${url}`,
+    )}`
   }
 
-  const currentUrl = useMemo(() => {
-    if (url) return url
-
-    if (typeof window !== "undefined") {
-      return window.location.href
-    }
-
-    return ""
-  }, [url])
-
-  const currentTitle = useMemo(() => {
-    if (title) return title
-
-    if (typeof document !== "undefined") {
-      return document.title
-    }
-
-    return ""
-  }, [title])
-
-  const encodedUrl = encodeURIComponent(currentUrl)
-  const encodedTitle = encodeURIComponent(currentTitle)
 
   return (
     <div className="share my-10">

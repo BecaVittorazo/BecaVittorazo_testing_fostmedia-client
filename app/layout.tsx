@@ -3,10 +3,15 @@ import LayoutShell from "./components/LayoutShell"
 import Providers from "./providers"
 import Script from "next/script"
 import "./globals.css"
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://beat.joinfost.io"
-const DEFAULT_DESCRIPTION =
-  "FOSTBeat is a clear signal for digital business decision-makers who need to hear from a trusted source on what is happening in the software industry and how to prepare for the future."
+import JsonLd from "./components/JsonLd"
+import {
+  SITE_URL,
+  SITE_NAME,
+  DEFAULT_TITLE,
+  DEFAULT_DESCRIPTION,
+  DEFAULT_OG_IMAGE,
+} from "@/lib/site"
+import { organizationJsonLd, websiteJsonLd } from "@/lib/structuredData"
 
 // Site-wide fallback metadata. Any route without its own `generateMetadata`/
 // `metadata` export inherits this, so every shared page always shows a
@@ -14,30 +19,30 @@ const DEFAULT_DESCRIPTION =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "FOSTBeat - Tracking the Future of Software",
-    template: "%s | FOST Media",
+    default: DEFAULT_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
   description: DEFAULT_DESCRIPTION,
   openGraph: {
-    title: "FOSTBeat - Tracking the Future of Software",
+    title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     url: SITE_URL,
-    siteName: "FOST Media",
+    siteName: SITE_NAME,
     type: "website",
     images: [
       {
-        url: "/social.png",
+        url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 627,
-        alt: "FOST Media",
+        alt: SITE_NAME,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FOSTBeat - Tracking the Future of Software",
+    title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
-    images: ["/social.png"],
+    images: [DEFAULT_OG_IMAGE],
   },
 }
 
@@ -57,6 +62,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen flex flex-col ">
+        <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
         <Providers>
           <LayoutShell>{children}</LayoutShell>
         </Providers>

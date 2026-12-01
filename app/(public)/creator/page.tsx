@@ -7,6 +7,8 @@ export const metadata: Metadata = createShareMetadata({
   title: "Creators",
   description: "Meet the contributing writers and analysts behind FOST Media.",
   url: "/creator",
+  // Placeholder page with no content yet — keep it out of search results.
+  noIndex: true,
 })
 
 export default function page() {
