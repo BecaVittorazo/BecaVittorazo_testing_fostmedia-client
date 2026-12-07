@@ -23,6 +23,11 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "images.unsplash.com",
       },
+      { protocol: "https", hostname: "foststorage.s3.de.io.cloud.ovh.net" },
+      {
+        protocol: "https",
+        hostname: "datasetstorage.ams3.digitaloceanspaces.com",
+      },
     ],
   },
 }
