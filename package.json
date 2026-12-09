@@ -7,7 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prepare": "husky"
+    "prepare": "husky",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static",
+    "storybook:fixtures": "node .storybook/fixtures/build-fixtures.ts",
+    "typecheck": "tsc --noEmit",
+    "check:spacing": "node scripts/check-spacing.mjs"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.5.1",
@@ -18,10 +23,17 @@
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-icons": "^5.6.0",
-    "react-markdown": "^10.1.0"
+    "react-markdown": "^10.1.0",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
+    "@storybook/addon-a11y": "^11.0.2",
+    "@storybook/addon-docs": "^11.0.2",
+    "@storybook/addon-links": "^11.0.2",
+    "@storybook/addon-themes": "^11.0.2",
+    "@storybook/nextjs-vite": "^11.0.2",
     "@tailwindcss/postcss": "^4",
+    "@tailwindcss/vite": "^4.3.5",
     "@tanstack/eslint-plugin-query": "^5.101.1",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -30,8 +42,11 @@
     "eslint-config-next": "16.2.9",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
+    "remark-gfm": "^4.0.1",
+    "storybook": "^11.0.2",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vite": "^7.3.8"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs}": "eslint -c eslint.precommit.config.mjs --no-warn-ignored"

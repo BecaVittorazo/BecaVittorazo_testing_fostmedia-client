@@ -1,189 +1,59 @@
 import Link from "next/link"
-import React from "react"
-import FooterSubscribeForm from "./FooterSubscribeForm"
+import { asset } from "@/lib/asset"
+import { NewsletterForm } from "./content/NewsletterForm"
+import { isExternal } from "./ui"
+import { footerNav } from "./layout/navigation"
 
 export default function Footer() {
   return (
-    <footer className="text-white border-t border-[#747271]  bg-[#111525]">
-      <div className="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
-        <div className="md:flex md:justify-between">
-          <div className="mb-6 md:mb-0">
-            <Link
-              href="/"
-              className="flex items-center mb-2"
-              /*   target="_blank" */
-              rel="noopener noreferrer"
-            >
-              <img
-                src="/fostBeatLogo-dark.svg"
-                className="h-7 "
-                alt="FOSTBeat Logo"
-              />
-            </Link>
-            <p className="mt-4 text-sm text-white w-3/4">
-              Get a weekly roundup of FOST articles,talks, and events in your
-              inbox.
-            </p>
-
-            <FooterSubscribeForm />
-            <span className="text-xs text-[#BCC4D0]   mt-4 block">
-              FOST does not sell your information or share it with unaffiliated
-              third parties.
-            </span>
-          </div>
-          <div className="grid grid-cols-4 gap-8 sm:gap-6 sm:grid-cols-4 footer-links">
-            <div>
-              <span className="mb-6 text-sm font-semibold text-heading uppercase main-color">
-                FOR READERS
-              </span>
-              <ul className="text-body font-medium mt-5">
-                <Link
-                  href="/blog"
-                  className="mb-6 text-sm font-semibold text-heading "
-                >
-                  Blog
-                </Link>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="/industry"
-                    className="text-sm font-semibold text-heading"
-                  >
-                    Industry Trends
-                  </Link>
-                </li>
-                <li className="mb-4 mt-4">
-                  <Link href="/pulse" className="">
-                    Pulse
-                  </Link>
-                </li>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="https://digitalswag.joinfost.io/"
-                    className="text-sm font-semibold text-heading"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Digital Swag
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <span className="mb-6 text-sm font-semibold text-heading uppercase main-color">
-                FOR PARTNERS
-              </span>
-              <ul className="text-body font-medium mt-5">
-                <Link
-                  href="https://datasetstorage.ams3.cdn.digitaloceanspaces.com/fost-media/FOST%20Sponsorship%202027.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-6 text-sm font-semibold text-heading "
-                >
-                  Become a Sponsor
-                </Link>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="https://apidays.typeform.com/speak?typeform-source=joinfost.io"
-                    className="text-sm font-semibold text-heading"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Speak at FOST
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <span className="mb-6 text-sm font-semibold text-heading uppercase main-color">
-                Legal & Privacy
-              </span>
-              <ul className="text-body font-medium mt-5">
-                <Link
-                  href="/code-of-conduct"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-6 text-sm font-semibold text-heading "
-                >
-                  Code of conduct
-                </Link>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="/privacy-policy"
-                    className="text-sm font-semibold text-heading"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Privacy Policy
-                  </Link>
-                </li>
-                {/*      <li className="mb-4 mt-4">
-                  <Link
-                    href="/cookie-setting"
-                    className=""
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Cookie Setting
-                  </Link>
-                </li> */}
-              </ul>
-            </div>
-
-            <div>
-              <span className="mb-6 text-sm font-semibold text-heading uppercase main-color">
-                FOST
-              </span>
-
-              <ul className="text-body font-medium mt-5">
-                <Link
-                  href="https://joinfost.io"
-                  className="mb-6 text-sm font-semibold text-heading "
-                  target="_blank"
-                >
-                  Join FOST
-                </Link>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="https://joinfost.io/events"
-                    className="text-sm font-semibold text-heading"
-                    target="_blank"
-                  >
-                    Events
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="https://datasetstorage.ams3.cdn.digitaloceanspaces.com/fost-media/FOST%20Sponsorship%202027.pdf"
-                    target="_blank"
-                    className="text-sm font-semibold text-heading"
-                  >
-                    Become a sponsor
-                  </Link>
-                </li>
-                <li className="mb-4 mt-4">
-                  <Link
-                    href="mailto:contact@joinfost.io"
-                    target="_blank"
-                    className="text-sm font-semibold text-heading"
-                  >
-                    Contact Us
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
+    <footer className="border-t border-ink-border bg-ink text-on-ink">
+      <div className="container-page grid gap-block py-section-sm lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-section">
+        <div className="max-w-md">
+          {/* Rule: the logo has one size everywhere (44px high, like the header),
+              so its tagline stays legible. Width always follows the logo's ratio. */}
+          <Link href="/" className="focus-ring inline-flex rounded-sm">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset("/fostBeatLogo-dark.svg")} alt="FOSTBeat home" className="h-11 w-auto max-w-none" />
+          </Link>
+          <p className="mt-stack text-body text-on-ink">
+            Get a weekly roundup of FOST articles, talks and events in your inbox.
+          </p>
+          <NewsletterForm tone="onInk" className="mt-card" />
+          <p className="text-caption text-on-ink-muted">
+            FOST does not sell your information or share it with unaffiliated third parties.
+          </p>
         </div>
+
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-grid sm:grid-cols-4">
+          {footerNav.map((group) => (
+            <div key={group.title}>
+              <h2 className="text-body-sm font-semibold uppercase tracking-wide text-brand">
+                {group.title}
+              </h2>
+              <ul className="mt-stack flex flex-col gap-stack">
+                {group.links.map((link) => {
+                  const external = isExternal(link.href)
+                  return (
+                    <li key={link.label}>
+                      <Link
+                        href={link.href}
+                        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        className="focus-ring rounded-sm text-body-sm font-medium text-on-ink-muted transition-colors hover:text-on-ink"
+                      >
+                        {link.label}
+                        {external && <span className="sr-only"> (opens in a new tab)</span>}
+                      </Link>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          ))}
+        </nav>
       </div>
 
-      <div className="py-5 text-center border-t border-[#747271] mt-10">
-        <span className="text-sm text-center">
-          © {new Date().getFullYear()}{" "}
-          {/*  <a href="https://joinfost.io/" className="hover:underline">
-              FOST
-            </a> */}
-          FOST - Future of Software Technologies Conference. All rights
-          reserved.
-        </span>
+      <div className="border-t border-ink-border py-card text-center text-body-sm text-on-ink-muted">
+        © {new Date().getFullYear()} FOST – Future of Software Technologies Conference. All rights reserved.
       </div>
     </footer>
   )

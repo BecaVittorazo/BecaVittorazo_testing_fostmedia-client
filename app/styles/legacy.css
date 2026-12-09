@@ -1,0 +1,44 @@
+/*
+ * LEGACY CLASSES — do not use in new code.
+ * Kept only for the /webinars landing page, which is not yet migrated to the
+ * component library. Delete each rule once nothing references it.
+ */
+
+@utility main-color {
+  color: var(--color-brand);
+}
+@utility brand-bg {
+  background-color: var(--color-brand);
+}
+
+.webinars-hero-bg {
+  background: linear-gradient(320deg, #004b8b 0%, #4e96d5 35%, #3f7ab0 61%, #001022 100%);
+}
+.webinars-hero-speakers-bg {
+  background: linear-gradient(180deg, #ff5b00 0%, #fc620001 100%) 40% 0% no-repeat;
+}
+.webinars-hero-speakers-bg-bottom {
+  background: linear-gradient(111deg, #f7931e 0%, #fc6200 55%, #e8442a 100%);
+}
+.webinars-hero-cta-bg {
+  background: linear-gradient(180deg, #4382ba00 0%, #001939 100%);
+}
+.webinars-profit-bg,
+.webinars-hero-speakers-bg-over {
+  background: linear-gradient(180deg, #ffeee3 0%, #ffffff 100%);
+}
+.webinars-button {
+  background: linear-gradient(270deg, var(--color-brand-strong) 0%, var(--color-brand) 100%);
+  box-shadow: 0 10px 15px #e4542540;
+  border-radius: 80px;
+}
+.proof-in-the-market h2 {
+  font-size: 60px;
+  line-height: 1;
+}
+
+/* Webinars light sections in dark mode */
+[data-theme="dark"] .webinars-profit-bg,
+[data-theme="dark"] .webinars-hero-speakers-bg-over {
+  background: var(--color-canvas);
+}

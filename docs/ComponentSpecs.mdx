@@ -1,0 +1,65 @@
+import { Meta, Canvas } from "@storybook/addon-docs/blocks"
+import * as Content from "../app/components/content/Content.stories"
+import * as Primitives from "../app/components/ui/Primitives.stories"
+
+<Meta title="Foundations/Component specs" />
+
+# Component specs
+
+The fixed anatomy of each component. If a design needs something different, change the spec here and in the component together, never in one page only.
+
+## Article card
+
+<Canvas of={Content.ArticleCards} />
+
+| Part | Rule |
+| --- | --- |
+| Image | 16:9, `object-cover`. Missing image → FOSTBeat mark. Zooms 3% on hover |
+| Padding | `card` (24px) on all sides of the text area |
+| Spacing inside | `stack` (12px) between tags, title, excerpt, meta |
+| Tags | Max 2, `text-overline`, wrap onto a second row if needed |
+| Title | `text-h3` bold, **max 3 lines**, then "…" |
+| Excerpt | `text-body-sm`, **max 3 lines**, cut at a word with "…" |
+| Meta | `text-caption`, pinned to the bottom so cards in a row line up |
+| Horizontal variant | Image 38% width from tablet up; same padding and line limits |
+| Interaction | Whole card is one link; title turns orange on hover; orange focus ring |
+
+## Video card
+
+<Canvas of={Content.Videos} />
+
+| Part | Rule |
+| --- | --- |
+| Thumbnail | 16:9, play button centred, turns orange on hover |
+| Padding | `card` (24px) all sides |
+| Title | `text-body` medium, **max 4 lines**, then "…" |
+| Height | Cards in a carousel share the height of the tallest |
+
+## Event card
+
+<Canvas of={Content.Events} />
+
+| Part | Rule |
+| --- | --- |
+| Size | 320px tall, background image from the CMS |
+| Padding | `card` (24px) all sides |
+| Date | `text-h3` day and month, year beside it in `text-body-sm` |
+| Title | `text-h4` semibold orange, **max 2 lines**, wraps on narrow cards |
+| Past events | Greyed image, grey border, "Past event" label; listed after upcoming ones |
+
+## Section label and tags
+
+<Canvas of={Primitives.SectionLabels} />
+
+| Component | Rule |
+| --- | --- |
+| Section label | Pill, `text-body-sm` uppercase. **Light mode:** dark pill, white text. **Dark mode:** white pill, black text. On dark sections: always white |
+| Category tag | Pill, `text-overline` uppercase, tag colour with dark text in both themes |
+
+## Carousel
+
+| Part | Rule |
+| --- | --- |
+| Cards per view | 1.2 on phones, 2 on tablets, 4 on desktop |
+| Gap | `grid` (24px) |
+| Controls | Previous/Next always visible under the row; arrow keys when focused; swipe on touch |

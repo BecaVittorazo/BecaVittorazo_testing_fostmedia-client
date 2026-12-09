@@ -1,0 +1,68 @@
+import { Meta } from "@storybook/addon-docs/blocks"
+
+<Meta title="Library/How components respond" />
+
+# Interactions
+
+How every interactive component responds: what triggers it, what happens, how it works from the
+keyboard, and what screen readers hear. The **Demo** column names the component's own story: open it
+and use the **Interactions** tab under the preview to watch the steps, pause or replay them. How each element *looks* in
+hover, focus, pressed and disabled is in **Library → Interaction states**.
+
+## Shared rules
+
+- **One link or button per target.** A card is one link (the whole card is clickable); nothing inside a card is a second link. Tags on cards are labels, not links.
+- **External links** open in a new tab and say "(opens in a new tab)" to screen readers. Internal links stay in the same tab.
+- **Keyboard:** everything clickable is reachable with Tab, in reading order. Buttons, links and fields show the orange focus ring; cards show no outline, only the hover look (deeper shadow, orange title). Enter opens links; Enter or Space presses buttons. Escape closes anything that opened.
+- **Feedback:** every action answers within 100 ms (pressed state, spinner or text change). Results that arrive later are announced with a polite live region.
+- **Hover is a bonus.** Nothing is only available on hover, because phones and keyboards have none.
+- **Motion:** smooth scrolling and zoom switch off when the visitor asks for reduced motion.
+
+## Navigation
+
+| Component | Trigger | What happens | Keyboard | Screen reader | Demo |
+| --- | --- | --- | --- | --- | --- |
+| Navbar link | Click | Goes to the page; the current section is orange (`aria-current="page"`) | Tab, Enter | "Blog, link, current page" | – |
+| Mobile menu button (below 1024 px) | Click | Opens the menu under the bar; icon turns into ✕. Choosing a link closes it | Enter or Space toggles; **Escape closes** and returns focus to the button | "Open menu / Close menu, button, expanded/collapsed" | Sections → Navbar: mobile menu |
+| Theme toggle | Click | Switches light ⇄ dark at once and remembers the choice on this device | Enter or Space | "Switch to dark mode, button" | Sections → Navbar |
+| Welcome bar button | Click | Opens *Welcome to FOSTBeat* | Tab, Enter | "Read our story, link" | – |
+| Footer links | Click | Go to the page; social icons open in a new tab | Tab, Enter | Link name, plus "(opens in a new tab)" for external | – |
+| Table of contents (desktop sidebar) | Click a heading | Jumps to that heading, updates the address (`#heading`), highlights it. While reading, the highlight follows the heading on screen | Tab, Enter | "Section name, link, current location" | Sections → Article: byline, share, contents |
+| Article sidebar (desktop) | Scroll over it | Scrolls only the sidebar (contents + ads); the article stays still. Scrolling stops at its end and does not move the page | Tab moves into it; the page scrolls to keep focus visible | Contents are a "Table of contents" navigation landmark | – |
+
+## Content
+
+| Component | Trigger | What happens | Keyboard | Screen reader | Demo |
+| --- | --- | --- | --- | --- | --- |
+| Article card | Click anywhere on the card | Opens the article (same tab) | Tab focuses the card (deeper shadow, orange title, no outline), Enter opens | Reads the title as the link name | Components → Article cards |
+| Video card | Click | Opens the video on YouTube in a new tab | Tab, Enter | Title + "(opens in a new tab)" | – |
+| Event card | Click | Opens the event page in a new tab | Tab, Enter | Date, city, "Event Info" + "(opens in a new tab)" | – |
+| Ad | Click the image | Opens the partner's page in a new tab. No hover effect | Tab, Enter | Ad title + "(opens in a new tab)"; the "Partner" tag is read first | – |
+| Carousel | Next / Previous, swipe, or scroll | Moves by one screen of cards (90 % of the width) with snap. Buttons stay visible | Arrow Left/Right when the track is focused; Tab reaches the buttons | "Videos and podcasts, carousel"; each card "2 of 6" | Components → Carousel |
+| Share buttons | Click LinkedIn / Bluesky / Email | Opens the share window or email app with the title and link | Tab, Enter | "Share on LinkedIn, button" | – |
+| Copy link | Click | Copies the article link; icon becomes ✓ for 2 seconds | Tab, Enter | Announces "Link copied to clipboard" | Sections → Article: byline, share, contents |
+
+## Forms and filters
+
+| Component | Trigger | What happens | Keyboard | Screen reader | Demo |
+| --- | --- | --- | --- | --- | --- |
+| Newsletter sign-up | Submit | Button shows "Subscribing…" and is disabled; then "Thanks for subscribing! Check your inbox to confirm." or the error in the same place. An email without @ is stopped by the browser before sending | Enter in the field submits | Result announced (live region) | Components → Newsletter, Sections → Newsletter banner |
+| Blog category filter | Click a category | Shows only that category; one at a time. **All** shows every article again | Tab, Enter or Space | "AI, toggle button, pressed" | Sections → Category filter |
+| Ask Pulse | Submit a question | Button turns into "Searching…" (disabled), then the speaker answers appear with name, role, company and event. No result → "No answers found for this question". Results can be saved with "Download PDF" | Enter submits | Results area is a live region; quotes read in order | Website → Pulse → Page |
+| Text field | Click or Tab | Focus ring (orange; purple on Pulse). Hover darkens the border | Tab | Label is always read, even when hidden visually | – |
+
+## Adding a new interactive component
+
+1. Build it from `Button`, `TextLink`, `TextField`, `focus-ring` or `card-focus` (see `DESIGN.md` → Interaction states).
+2. Add a row to the right table on this page: trigger, what happens, keyboard, screen reader.
+3. If it is a flow (opens, submits, changes state), write its steps in `.storybook/plays.ts` and attach them to the component's own story with `play`.
+4. Show its states in **Library → Interaction states**.
+
+## The tabs under each story
+
+| Tab | What it is for | Where to try it |
+| --- | --- | --- |
+| **Interactions** | Replays a short scripted demo step by step (hover, keyboard focus, click, typing) and checks the result. Use the buttons to pause, step back or replay. A green tick means the component behaved as specified. | Library → Interaction states (every story), component stories such as Navbar, Category filter, Newsletter, Pulse page |
+| **Actions** | A live log of events: every click, keystroke or focus on a component that reports it appears here with its details. It proves the component fires the event the developer will connect. | Library → Playground, Library → Interaction states → Buttons |
+| **Controls** | Change a component's settings live without code: variant, size, text, disabled, tone, accent. The preview updates as you change them. | Library → Playground (Button, Text field, Tag) |
+| **Accessibility** | Automatic checks (contrast, labels, roles) on the story. | Every story |

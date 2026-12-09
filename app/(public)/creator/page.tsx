@@ -1,6 +1,6 @@
 import React from "react"
 import type { Metadata } from "next"
-import BackToBlogBtn from "../../components/BackToBlogBtn"
+import { TextLink } from "../../components/ui"
 import createShareMetadata from "@/lib/metadata"
 
 export const metadata: Metadata = createShareMetadata({
@@ -13,8 +13,10 @@ export const metadata: Metadata = createShareMetadata({
 
 export default function page() {
   return (
-    <div>
-      <BackToBlogBtn section="blog" />
+    <div className="container-page pt-block pb-section">
+      <TextLink href="/blog" tone="fg">
+        <span aria-hidden="true">←</span> Back to Blog
+      </TextLink>
     </div>
   )
 }

@@ -1,0 +1,488 @@
+{
+ "_note": "Snapshot of the FOSTBeat CMS taken 4 Dec 2026 for the Storybook preview. Images are local copies in .storybook/public/cms.",
+ "featured": [
+  "open-source-ai-reaches-a-new-urgency",
+  "data-context-agentic-ai",
+  "the-dumbbell-problem"
+ ],
+ "posts": [
+  {
+   "id": 259,
+   "documentId": "ch3u1gbzdcpkh27f4wb5ufnk",
+   "Title": "Open source AI faces a new urgency",
+   "Slug": "open-source-ai-reaches-a-new-urgency",
+   "Excerpt": "An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona on 26 October, 2026. AI leaders warned that there is concerted global effort at present to control the AI agenda amongst a handful of US-based players. New strategies to enable AI technologies to be a global resource for all are needed.",
+   "publishedAt": "2026-11-26T22:22:39.513Z",
+   "categories": [
+    "Digital Resilience"
+   ],
+   "author": [
+    "Mark",
+    "Boyd"
+   ],
+   "readTime": "10 min read"
+  },
+  {
+   "id": 258,
+   "documentId": "olz278mhtx5xa7mt5vkrt66y",
+   "Title": "Data context is the missing layer for agentic AI",
+   "Slug": "data-context-agentic-ai",
+   "Excerpt": "An advisor that misreads context gives a wrong answer that a human can catch (maybe). An AI agent that misreads context gives a wrong action, already executed. How do you avoid this?",
+   "publishedAt": "2026-11-25T07:52:23.208Z",
+   "categories": [
+    "MCP & Context"
+   ],
+   "author": [
+    "Kseniia",
+    "Ilchenko"
+   ],
+   "readTime": "6 min read"
+  },
+  {
+   "id": 253,
+   "documentId": "v1w7r1yi177wel0qom7v4sfb",
+   "Title": "They call it the \"dumbbell problem\", and everyone is facing it",
+   "Slug": "the-dumbbell-problem",
+   "Excerpt": "With AI in the software development and API development lifecycle, we now have one end where product and feature discovery slows down. On the other end, bottlenecks are created as pull requests increase by 10X. Welcome to the dumbbell problem.",
+   "publishedAt": "2026-11-23T16:16:48.330Z",
+   "categories": [
+    "API Strategy & Practice",
+    "MCP & Context"
+   ],
+   "author": [
+    "Mark",
+    "Boyd"
+   ],
+   "readTime": "11 min read"
+  },
+  {
+   "id": 210,
+   "documentId": "hu311zg02o93qn542q8drpot",
+   "Title": "Beyond the Pilot: Leading the Autonomous Enterprise in the Agentic Era",
+   "Slug": "beyond-the-pilot-leading-the-autonomous-enterprise-in-the-agentic-era",
+   "Excerpt": "Su Jella explores the rise of the Sovereign Autonomous Enterprise, dissecting why Black Box Dependency is the greatest strategic risk of 2026 and how leaders can build resilient, independent AI ecosystems that respect regional data residency without sacrificing innovation.",
+   "publishedAt": "2026-11-13T19:05:01.352Z",
+   "categories": [
+    "Generative AI & LLM"
+   ],
+   "author": [
+    "Su",
+    "Jella"
+   ],
+   "readTime": "8 min read"
+  },
+  {
+   "id": 176,
+   "documentId": "njimewuxy7r5kcqwse7c1at1",
+   "Title": "From API Governance to API Intelligence: Preparing for the AI-Driven API Economy",
+   "Slug": "api-intelligence-to-governance-ai-api-economy",
+   "Excerpt": "APIs have evolved far beyond simple technical interfaces; they are now critical business enablers powering modern digital ecosystems. In today’s fast-paced, AI-driven environment, building APIs that are high-value, performant, and secure is only part of the equation. Equally important is governing these APIs smartly to unlock their full potential",
+   "publishedAt": "2026-11-09T20:14:12.434Z",
+   "categories": [
+    "AI & API Security",
+    "API Strategy & Practice"
+   ],
+   "author": [
+    "Harsha",
+    "Chelle"
+   ],
+   "readTime": "7 min read"
+  },
+  {
+   "id": 173,
+   "documentId": "jfrg77lkbfz7845hbhkhw61q",
+   "Title": "Welcome to FOSTBeat",
+   "Slug": "welcome-to-fostbeat",
+   "Excerpt": "An overview of the new tech media site FOSTBeat and its four working principles.",
+   "publishedAt": "2026-11-08T17:41:31.341Z",
+   "categories": [
+    "Opinions & Editorial"
+   ],
+   "author": [
+    "Mark",
+    "Boyd"
+   ],
+   "readTime": "8 min read"
+  },
+  {
+   "id": 165,
+   "documentId": "l2xpg5xk09pib6lmnbumrgg1",
+   "Title": "Postman’s agent gateway cut exposed tools from 104 to 4",
+   "Slug": "postman-agent-gateway-cut-exposed-tools",
+   "Excerpt": "Get the latest information from the world of APIs from the apidays newsletter",
+   "publishedAt": "2026-11-07T15:20:44.399Z",
+   "categories": [
+    "Opinions & Editorial"
+   ],
+   "author": [
+    "FOST",
+    "Team"
+   ],
+   "readTime": "10 min read"
+  },
+  {
+   "id": 162,
+   "documentId": "rb1lc5gn66hxh4w3qid36ky2",
+   "Title": "Designing for Change: How UX Can Help Solve the Climate Crisis",
+   "Slug": "sustainable-ux-digital-carbon-footprint",
+   "Excerpt": "In today’s rapidly evolving digital world, the intersection of technology and sustainability has never been more critical. As a UX expert and sustainability innovator, I am passionate about transforming how technology drives climate action. This article explores how user experience (UX) design, often misunderstood as merely making apps easier to use, can actually become a […]",
+   "publishedAt": "2026-11-07T15:06:40.575Z",
+   "categories": [
+    "GreenIT"
+   ],
+   "author": [
+    "Julie",
+    "Schiller"
+   ],
+   "readTime": "7 min read"
+  },
+  {
+   "id": 161,
+   "documentId": "hd74tacfnesf5jqaan04v89b",
+   "Title": "How (Not) to Run a GraphQL Stewardship Group",
+   "Slug": "graphql-stewardship-best-practices-alphasense",
+   "Excerpt": "GraphQL is rapidly becoming a core technology for modern APIs, yet managing its adoption and evolution within complex organizations remains a significant challenge. In this article, I will share my experience and lessons learned from leading a GraphQL stewardship group at AlphaSense, distilled from my presentation at apidays Helsinki & North 2025. I aim to […]",
+   "publishedAt": "2026-11-07T15:05:44.953Z",
+   "categories": [
+    "API Strategy & Practice"
+   ],
+   "author": [
+    "Gadiel",
+    "Cruz"
+   ],
+   "readTime": "9 min read"
+  },
+  {
+   "id": 160,
+   "documentId": "gzqqryu6tgut86w3i0xrygnr",
+   "Title": "Build Cost Effective Asynchronous GraphQL APIs Using Serverless",
+   "Slug": "build-cost-effective-asynchronous-graphql-apis-serverless",
+   "Excerpt": "At apidays New York, I had the opportunity to share insights from my work and research on a topic that’s close to my day-to-day engineering practice: building cost-effective asynchronous GraphQL APIs using serverless technologies. As a senior engineer with a deep focus on cloud computing, much of my work revolves around exploring the potential of serverless […]",
+   "publishedAt": "2026-11-07T15:05:15.465Z",
+   "categories": [
+    "API Strategy & Practice"
+   ],
+   "author": [
+    "Balaji",
+    "Thadagam Kandavel"
+   ],
+   "readTime": "8 min read"
+  },
+  {
+   "id": 159,
+   "documentId": "mrpljwq722xql0l946uh4siu",
+   "Title": "TMForum's AsyncAPIs For a New Era of Event-Driven Architecture",
+   "Slug": "ai-agents-asyncapi-conversational-interfaces-event-streams",
+   "Excerpt": "In the rapidly evolving landscape of telecommunications, the adoption of asynchronous APIs marks a crucial shift towards event-driven architecture. This article delves into the insights shared by Naresh Jain, Founder and CEO of Specmatic, and Pierre Gauthier, Chief API Architect at TM Forum, during their presentation at Apidays Paris 2024.",
+   "publishedAt": "2026-11-07T15:04:39.387Z",
+   "categories": [
+    "API Strategy & Practice",
+    "Open Technologies & Open Digital Ecosystems"
+   ],
+   "author": [
+    "Naresh",
+    "Jain"
+   ],
+   "readTime": "7 min read"
+  },
+  {
+   "id": 158,
+   "documentId": "zxfmw412fkovzrqugiw0cd97",
+   "Title": "APIs in the Agentic World: Navigating the Future of AI Agents",
+   "Slug": "ai-agents-llm-apis-ronak-shah-aws-future",
+   "Excerpt": "We're standing at a pivotal moment. The rise of AI agents and Large Language Models (LLMs) isn't just a technological shift; it's fundamentally reshaping how we think about APIs and their role in digital ecosystems.",
+   "publishedAt": "2026-11-07T15:03:58.312Z",
+   "categories": [
+    "Generative AI & LLM"
+   ],
+   "author": [
+    "Ronak",
+    "Shah"
+   ],
+   "readTime": "10 min read"
+  },
+  {
+   "id": 157,
+   "documentId": "czlxgtqptlwu20y265zv6x9h",
+   "Title": "Building Enterprise-Ready Agentic AI Workflows: Why Standards and Human Oversight Matter",
+   "Slug": "building-enterprise-ready-agentic-ai-workflows-why-standards-and-human-oversight-matter",
+   "Excerpt": "As enterprises move beyond pilot programs to production-grade Agentic AI, they face a dual challenge: fragmentation and risk. Isolated AI agents create data silos, while full autonomy introduces compliance and accuracy risks.",
+   "publishedAt": "2026-11-07T15:03:19.390Z",
+   "categories": [
+    "Generative AI & LLM"
+   ],
+   "author": [
+    "Balaji",
+    "Sundara"
+   ],
+   "readTime": "9 min read"
+  },
+  {
+   "id": 156,
+   "documentId": "onih987opp8lldkbphp1ru8b",
+   "Title": "4 Identity Factors You Didn't Know You Needed to Support Large Organizations in Your SaaS",
+   "Slug": "identity-factors-support-large-organizations-saas",
+   "Excerpt": "Building a successful Software as a Service (SaaS) platform is an exciting journey, especially when your product begins to gain traction and attract a diverse user base. Whether you started with a simple idea to solve a unique problem or are scaling an existing service, one inevitable challenge emerges as you grow: supporting large organizations […]",
+   "publishedAt": "2026-11-07T15:00:11.463Z",
+   "categories": [
+    "AI & API Security"
+   ],
+   "author": [
+    "Daizen",
+    "Ikahara"
+   ],
+   "readTime": "7 min read"
+  },
+  {
+   "id": 154,
+   "documentId": "r2a3nl6lh0qtjg4vxg0zduwi",
+   "Title": "Why Businesses Need APIs for EU Digital Identity",
+   "Slug": "apis-for-eu-digital-identity",
+   "Excerpt": "Integrating APIs for EU Digital Identity (EUDI) is pivotal for businesses aiming to enhance security, streamline operations, and ensure compliance. By 2030, the EU anticipates that 80% of its citizens, approximately 750 million people, will be utilizing digital identities. Such APIs facilitate effortless customer identity verification, reducing fraud and simplifying onboarding processes.",
+   "publishedAt": "2026-11-07T14:58:49.405Z",
+   "categories": [
+    "API Strategy & Practice"
+   ],
+   "author": [
+    "Omer",
+    "Shafiq"
+   ],
+   "readTime": "7 min read"
+  },
+  {
+   "id": 153,
+   "documentId": "vd321qks8irj3tnsnivvymq5",
+   "Title": "From LLMs to MCPs: The Next API Security Battleground",
+   "Slug": "from-llms-to-mcps-the-next-api-security-battleground",
+   "Excerpt": "We’re still some way off from Artificial Intelligence (AI) achieving the singularity i.e. intelligence that surpasses humans. But it’s evolving at a far faster pace than previously anticipated. When ChatGPT burst onto the scene, it was thought AI would take decades to achieve the same level of intelligence as a human but that could now […]",
+   "publishedAt": "2026-11-07T14:57:57.299Z",
+   "categories": [
+    "AI & API Security"
+   ],
+   "author": [
+    "Mohammad",
+    "Ismail"
+   ],
+   "readTime": "5 min read"
+  },
+  {
+   "id": 152,
+   "documentId": "vklmzy8yprky8y375u96fzcu",
+   "Title": "Unlocking Dynamic Frontend Development in Jupyter with JSON Schema",
+   "Slug": "jupyter-with-json-schema",
+   "Excerpt": "Jupyter is widely known for enabling data scientists and engineers to build, test, and iterate in a flexible, language-agnostic environment. But behind the scenes, configuring and launching kernels for various compute environments—like Spark or Python—requires precision and customization. In this article, we’ll explore how my team at Apple is using JSON Schema to unlock a […]",
+   "publishedAt": "2026-11-07T14:57:21.026Z",
+   "categories": [
+    "API Strategy & Practice",
+    "Open Technologies & Open Digital Ecosystems"
+   ],
+   "author": [
+    "Neha",
+    "Singla"
+   ],
+   "readTime": "4 min read"
+  },
+  {
+   "id": 151,
+   "documentId": "vrxk6f07hifqn60z7wjv0sfd",
+   "Title": "Build for ALL of Your Users: A Deep Dive Into Designing User-Centric APIs",
+   "Slug": "designing-apis-for-users-and-their-users",
+   "Excerpt": "APIs form the backbone of modern digital products, enabling seamless communication between services and powering countless applications we rely on daily. Yet, despite their critical importance, I’ve often noticed a recurring issue: many APIs aren’t designed with the end users in mind. This disconnect frequently leads to frustrating experiences—not only for developers but ultimately for […]",
+   "publishedAt": "2026-11-07T14:56:42.575Z",
+   "categories": [
+    "API Strategy & Practice"
+   ],
+   "author": [
+    "Anthony",
+    "Lusardi"
+   ],
+   "readTime": "6 min read"
+  }
+ ],
+ "industries": [
+  {
+   "id": 15,
+   "documentId": "emqi1091y46g0zch4n97n6op",
+   "title": "Sector deep dive: Banking and finance",
+   "Slug": "sector-deep-dive-banking-and-finance",
+   "Excerpt": "API infrastructure has become the backbone for modern, digital banking, and has enabled financial services to enter markets and compete. The banking and finance industry is estimated to account for 5% of all global API traffic.",
+   "publishedAt": "2026-11-03T19:51:47.881Z",
+   "categories": [],
+   "author": [
+    "FOST",
+    "Team"
+   ],
+   "readTime": "3 min read"
+  }
+ ],
+ "videos": [
+  [
+   26,
+   "Thoughts on the Future of Software: Alex Williams on the rise of the prosumer builder",
+   "gWID5QgORlY"
+  ],
+  [
+   22,
+   "Solving software chaos with Niha Kargudri",
+   "4Da_McbVb_0"
+  ],
+  [
+   21,
+   "The API Evangelist explains... MCP vs API?",
+   "1kSxiST44n0"
+  ],
+  [
+   14,
+   "Explaining GraphQL to my non-technical spouse",
+   "4R_HVQnvhjs"
+  ],
+  [
+   10,
+   "The Opportunity Dumbbell: Greg Kliewer and Jamie Beach at FOST Toronto 2026",
+   "DjMXiKZXdGY"
+  ],
+  [
+   8,
+   "FOST New York 2026 - The Execution Layer: Building APIs for the Agentic Era",
+   "XIYg4gOJmOw"
+  ],
+  [
+   6,
+   "FOST Singapore 2026 - The Execution Layer: Building APIs for the Agentic Era",
+   "V2uQJYTGo5o"
+  ],
+  [
+   4,
+   "FOST Munich 2026 - The Industrial Nervous System: Autonomous with Agentic APIs",
+   "pYp5mDzQ3js"
+  ],
+  [
+   2,
+   "FOST Amsterdam 2026 - Sovereign Intelligence: APIs for a Human-Centric Private and Public Sector",
+   "-yT7qFiSsws"
+  ]
+ ],
+ "events": [
+  [
+   18,
+   "Munich",
+   "2026-06-01",
+   "https://joinfost.io/events/munich"
+  ],
+  [
+   17,
+   "Singapore",
+   "2027-04-13",
+   "https://joinfost.io/events/singapore"
+  ],
+  [
+   15,
+   "New York",
+   "2026-05-26",
+   "https://joinfost.io/events/new-york"
+  ],
+  [
+   13,
+   "Amsterdam",
+   "2027-06-01",
+   "https://joinfost.io/events/amsterdam"
+  ],
+  [
+   9,
+   "FOST Australia",
+   "2026-10-28",
+   "https://joinfost.io/events/australia"
+  ],
+  [
+   7,
+   "FOST India",
+   "2026-08-19",
+   "https://www.apidays.global/events/india"
+  ],
+  [
+   6,
+   "FOST London",
+   "2026-09-30",
+   "https://joinfost.io/events/london"
+  ],
+  [
+   4,
+   "FOST Toronto",
+   "2026-09-09",
+   "https://joinfost.io/events/toronto"
+  ]
+ ],
+ "homeAds": [
+  [
+   "kkdmvp0whglh79851bknbksj",
+   "Mike Amundsen large animated",
+   "https://digitalswag.joinfost.io/offers/apimasters/928d520d-9219-42b9-9843-f875df5ecd75/designing-and-implementing-api-systems"
+  ]
+ ],
+ "postAds": [
+  [
+   "kn0rxfqwaq0ejkd9xxbm6tna",
+   "FOST Swag JSON Schema",
+   "https://digitalswag.joinfost.io/offers/apimasters/360e7db2-c13e-454c-92e5-ea59e6072f59/json-schema-for-openapi"
+  ],
+  [
+   "mma6t794894pcc0mzaepv9yj",
+   "AI Enabled API Lifecycle",
+   "https://www.apidays.global/report-download/the-ai-enabled-api-lifecycle-2026"
+  ],
+  [
+   "xs90gqemffnv1zcnv9k4pdac",
+   "Jentic animated square",
+   "https://jentic.com/report/enterprise-ai-disconnects"
+  ]
+ ],
+ "categories": [
+  {
+   "Title": "Generative AI & LLM",
+   "Heading": "Explore the latest ideas, insights, and innovations shaping Generative AI and Large Language Models.",
+   "Description": "",
+   "Ads": [
+    [
+     "GenerationAI",
+     "https://joinfost.io",
+     "logo-genai"
+    ],
+    [
+     "LaunchAny",
+     "https://launchany.com",
+     "logo-launchany"
+    ]
+   ]
+  },
+  {
+   "Title": "AI & API Security",
+   "Heading": "Explore the latest ideas, insights, and innovations shaping AI and APIs.",
+   "Description": "",
+   "Ads": [
+    [
+     "apidays",
+     "https://apidays.global/",
+     "logo-apidays-dark"
+    ],
+    [
+     "Treblle",
+     "https://treblle.com",
+     "logo-treblle"
+    ]
+   ]
+  },
+  {
+   "Title": "API Strategy & Practice",
+   "Heading": "",
+   "Description": "Everything you need to know to: Increase revenue through direct monetization and through partner development, Reduce operational and infrastructure costs, Meet the needs of internal, external and agent consumers of your APIs, Manage your API infrastructure, Build successful API and platform engineering teams.",
+   "Ads": [
+    [
+     "IN-PERSON AT FOST",
+     "https://apidays.global/",
+     "logo-apidays-dark"
+    ]
+   ]
+  }
+ ],
+ "_categoriesNote": "Only these 3 of the 11 categories have a description or sponsors in the CMS (4 Dec 2026)."
+}
