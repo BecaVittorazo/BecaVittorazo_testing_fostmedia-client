@@ -8,19 +8,19 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <section className="mx-auto max-w-screen-xl px-4 py-24 text-center">
-      <h1 className="text-3xl font-bold mb-4">Page not found</h1>
-      <p className="mb-8">
+    <section className="container-page py-section text-center">
+      <h1 className="mb-stack text-h1 font-bold">Page not found</h1>
+      <p className="mb-block">
         The page you are looking for doesn&apos;t exist or has been moved.
       </p>
-      <div className="flex justify-center gap-6">
-        <Link href="/" className="underline">
+      <div className="flex justify-center gap-inline">
+        <Link href="/" className="text-brand underline underline-offset-4">
           Home
         </Link>
-        <Link href="/blog" className="underline">
+        <Link href="/blog" className="text-brand underline underline-offset-4">
           Blog
         </Link>
-        <Link href="/industry" className="underline">
+        <Link href="/industry" className="text-brand underline underline-offset-4">
           Industry
         </Link>
       </div>

@@ -2,7 +2,7 @@ export type CategoryDescription = {
   Title: string
   Heading: string
   Description: string
-  Image: {
+  Image?: {
     url: string
   }
   Ads?: {

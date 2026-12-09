@@ -1,0 +1,29 @@
+import { Meta } from "@storybook/addon-docs/blocks"
+
+<Meta title="Start here" />
+
+# FOSTBeat design system
+
+This Storybook is the **visual source of truth** for beat.joinfost.io. Anything a reader can see on the site is built from the components here, styled only with the tokens in `app/styles/tokens.css`.
+
+## What's inside
+
+| Section | What it is |
+| --- | --- |
+| **Website** | A working copy of the site (Home, Blog, Article, Industry, Pulse) with a snapshot of real CMS content from 4 Dec 2026. Click any internal link to move between pages. |
+| **Foundations** | Colours, type scale, radius and shadow tokens. |
+| **Library › Primitives** | Button, TextLink, Tag, SectionLabel, Avatar, TextField, Spinner, Skeleton, StateMessage. |
+| **Library › Components** | ArticleCard, VideoCard, EventCard, AdSlot, Carousel, NewsletterForm. |
+| **Library › Sections** | Navbar, Footer, homepage sections, category filter, article parts. |
+
+Use the **paintbrush** in the toolbar to switch light/dark, the **viewport** menu for phone and tablet sizes, and the **Accessibility** panel to check each story.
+
+## Live Preview
+
+The **Live Preview** button in the toolbar (external-link icon) opens the running FOSTBeat website in a new tab, so you can compare the library with the real product. It points to the dev/staging site when one is configured, otherwise to beat.joinfost.io. Hover it to see the exact address.
+
+## Rules (see `DESIGN.md` in the repo)
+
+1. No raw hex colours, pixel font sizes or arbitrary radii in components: use a token, or add one.
+2. A new component is not finished until it has stories for its variants, empty/loading/error states, long content, dark mode and a phone viewport.
+3. Reuse before you build: check **Primitives** and **Components** first.

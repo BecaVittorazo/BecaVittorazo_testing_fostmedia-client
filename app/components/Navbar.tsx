@@ -1,180 +1,116 @@
 "use client"
 import Link from "next/link"
-import React from "react"
+import { asset } from "@/lib/asset"
+import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
+import { FiMenu, FiX } from "react-icons/fi"
 import ThemeToggle from "./ThemeToggle"
+import { ButtonLink, Button, cn, isExternal } from "./ui"
+import { EVENTS_URL, SPONSOR_DECK_URL, mainNav } from "./layout/navigation"
 
 export default function Navbar() {
-  const [isMenuOpen, setIsMenuOpen] = React.useState(false)
-  const pathname = usePathname()
-  const isTechPulse = pathname.includes("pulse")
+  const [open, setOpen] = useState(false)
+  const pathname = usePathname() ?? "/"
+  const isPulse = pathname.startsWith("/pulse")
+  const toggleRef = useRef<HTMLButtonElement>(null)
+
+  // Close the mobile menu whenever the page changes (it used to stay open).
+  const [lastPath, setLastPath] = useState(pathname)
+  if (pathname !== lastPath) {
+    setLastPath(pathname)
+    setOpen(false)
+  }
+
+  // Escape closes the menu and returns focus to the toggle.
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false)
+        toggleRef.current?.focus()
+      }
+    }
+    document.addEventListener("keydown", onKey)
+    return () => document.removeEventListener("keydown", onKey)
+  }, [open])
+
+  const isActive = (href: string) => !isExternal(href) && pathname.startsWith(href)
+  const logo = isPulse
+    ? { light: "/pulse-logo.svg", dark: "/pulse-logo-dark.svg", alt: "FOSTPulse home" }
+    : { light: "/fostBeatLogo.svg", dark: "/fostBeatLogo-dark.svg", alt: "FOSTBeat home" }
 
   return (
-    <nav className="bg-white   z-20 top-0 start-0   border-b">
-      <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto py-4 gap-3 md:gap-0">
-        <Link
-          href="/"
-          className="flex items-center space-x-3 rtl:space-x-reverse"
-        >
-          {!isTechPulse && (
-            <>
-              <img
-                src="/fostBeatLogo.svg"
-                className="h-12 pr-3 dark:hidden"
-                alt="FOSTBeat Logo"
-              />
-              <img
-                src="/fostBeatLogo-dark.svg"
-                className="h-12 pr-3 hidden dark:block"
-                alt="FOSTBeat Logo"
-              />
-            </>
-          )}
-
-          {isTechPulse && (
-            <>
-              <img
-                src="/pulse-logo.svg"
-                className="h-12 pr-3 dark:hidden"
-                alt="FOSTPulse Logo"
-              />
-              <img
-                src="/pulse-logo-dark.svg"
-                className="h-12 pr-3 hidden dark:block"
-                alt="FOSTPulse Logo"
-              />
-            </>
-          )}
+    <header className="sticky top-0 z-40 border-b border-border bg-surface/95 backdrop-blur supports-[backdrop-filter]:bg-surface/85 dark:bg-canvas-muted/95 dark:supports-[backdrop-filter]:bg-canvas-muted/85">
+      <nav aria-label="Main" className="container-page flex flex-wrap items-center justify-between gap-stack py-stack">
+        <Link href="/" className="focus-ring rounded-sm">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={asset(logo.light)} alt={logo.alt} className="h-11 dark:hidden" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={asset(logo.dark)} alt={logo.alt} className="hidden h-11 dark:block" />
         </Link>
-        <div className="flex items-center md:order-2 space-x-2 rtl:space-x-reverse">
+
+        <div className="flex items-center gap-inline lg:order-2">
           <ThemeToggle />
-          <Link
-            href="https://datasetstorage.ams3.cdn.digitaloceanspaces.com/fost-media/FOST%20Sponsorship%202027.pdf"
-            download
-            target="_blank"
-            className="hidden sm:inline-flex text-white bg-[#111525] hover:ring-3 ring-[#fc60004d] focus:ring-3 focus:ring-[#fc60004d]  font-medium leading-5 rounded-lg text-md px-5 py-2 focus:outline-none hover:shadow-md cursor-pointer border border-[#F65B06]"
+          <div className="hidden items-center gap-inline sm:flex">
+            <ButtonLink href={SPONSOR_DECK_URL} variant="secondary" size="sm" shape="rounded">
+              Sponsor
+            </ButtonLink>
+            <ButtonLink href={EVENTS_URL} variant="primary" size="sm" shape="rounded">
+              Events
+            </ButtonLink>
+          </div>
+          <Button
+            ref={toggleRef}
+            variant="ghost"
+            size="sm"
+            shape="rounded"
+            iconOnly
+            className="lg:hidden"
+            aria-controls="main-menu"
+            aria-expanded={open}
+            aria-label={open ? "Close menu" : "Open menu"}
+            onClick={() => setOpen((o) => !o)}
           >
-            Sponsor
-          </Link>
-          <Link
-            href="https://joinfost.io/events/"
-            target="_blank"
-            className="hidden sm:inline-flex text-white brand-bg hover:ring-3 ring-[#fc60004d] focus:ring-3 focus:ring-[#fc60004d]  font-medium leading-5 rounded-lg text-md px-5 py-2 focus:outline-none hover:shadow-md cursor-pointer"
-          >
-            Events
-          </Link>
-          <button
-            type="button"
-            onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-[#111525] dark:text-white rounded-lg md:hidden hover:bg-neutral-secondary-soft focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
-            aria-controls="navbar-sticky"
-            aria-expanded={isMenuOpen}
-          >
-            <span className="sr-only">Open main menu</span>
-            <svg
-              className="w-6 h-6"
-              aria-hidden="true"
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              fill="none"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeWidth="2"
-                d="M5 7h14M5 12h14M5 17h14"
-              />
-            </svg>
-          </button>
+            {open ? <FiX aria-hidden="true" className="h-6 w-6" /> : <FiMenu aria-hidden="true" className="h-6 w-6" />}
+          </Button>
         </div>
-        <div
-          className={`${isMenuOpen ? "block" : "hidden"} items-center justify-between w-full md:flex md:w-auto md:order-1`}
-          id="navbar-sticky"
+
+        <ul
+          id="main-menu"
+          className={cn(
+            "w-full flex-col border-t border-border pt-stack lg:order-1 lg:flex lg:w-auto lg:flex-row lg:gap-card lg:border-0 lg:pt-0",
+            open ? "flex" : "hidden",
+          )}
         >
-          <ul className="flex flex-col py-4 px-7 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
-            <li>
-              <Link
-                href="/blog"
-                className="block py-2 px-3 text-heading  text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Blog
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/industry"
-                className="block py-2 px-3 text-heading text-[#111525]  rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Industries
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/pulse"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Pulse
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="https://joinfost.io/events/"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Events
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="https://digitalswag.joinfost.io"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Digital Swag
-              </Link>
-            </li>
-            {/*   <li>
-              <Link
-                href="https://joinfost.io/newsletter"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Newsletter
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="https://joinfost.io/tutorials"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Tutorials
-              </Link>
-            </li> */}
-            {/*  <li>
-              <Link
-                href="https://joinfost.io"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                Join Fost
-              </Link>
-            </li> */}
-            <li>
-              <Link
-                href="https://www.apimasters.io/"
-                target="_blank"
-                className="block py-2 px-3 text-heading text-[#111525] rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent"
-              >
-                APIMasters
-              </Link>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+          {mainNav.map((item) => {
+            const external = isExternal(item.href)
+            return (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  aria-current={isActive(item.href) ? "page" : undefined}
+                  {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className={cn(
+                    "focus-ring block rounded-control px-3 py-2.5 font-medium text-fg transition-colors hover:bg-surface-muted hover:text-brand lg:px-0 lg:py-1 lg:hover:bg-transparent",
+                    "aria-[current=page]:text-brand-text",
+                  )}
+                >
+                  {item.label}
+                  {external && <span className="sr-only"> (opens in a new tab)</span>}
+                </Link>
+              </li>
+            )
+          })}
+          <li className="mt-inline flex gap-inline sm:hidden">
+            <ButtonLink href={SPONSOR_DECK_URL} variant="secondary" size="sm" shape="rounded">
+              Sponsor
+            </ButtonLink>
+            <ButtonLink href={EVENTS_URL} variant="primary" size="sm" shape="rounded">
+              Events
+            </ButtonLink>
+          </li>
+        </ul>
+      </nav>
+    </header>
   )
 }

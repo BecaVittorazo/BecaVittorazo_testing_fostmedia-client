@@ -1,0 +1,98 @@
+import { Meta } from "@storybook/addon-docs/blocks"
+import { Swatches, TypeScale, SpacingScale } from "./FoundationSwatches"
+
+<Meta title="Foundations/Tokens" />
+
+# Foundations
+
+All values live in `app/styles/tokens.css`. Tailwind turns each token into utilities: `--color-surface` gives `bg-surface`, `text-surface` and `border-surface`; `--text-h3` gives `text-h3`; `--radius-card` gives `rounded-card`.
+
+## Theme colours
+
+These switch automatically between light and dark. Toggle the theme in the toolbar to see the dark values.
+
+<Swatches tokens={[
+  ["canvas", "Page background"],
+  ["canvas-muted", "Alternate sections"],
+  ["surface", "Cards, inputs"],
+  ["surface-muted", "Pills, placeholders"],
+  ["fg", "Primary text"],
+  ["fg-muted", "Excerpts, secondary text"],
+  ["fg-subtle", "Meta: author, read time"],
+  ["border", "Hairlines"],
+]} />
+
+## Brand colours
+
+The same in both themes. There is **one orange**: `brand`. Near-identical oranges (#FF5900, #FE8540, #F65B06, #F56515, #FF6B26, #FF863F) and the orange-to-red gradients are gone. `brand-hover` (#FF7A29) is a clearly lighter, brighter shade used only as the hover fill of orange buttons and icons (orange text keeps `brand` and gets a thicker underline), and `tag` is the light peach for category tags. Never add another orange: if it is not `brand`, `brand-hover` or `tag`, it is wrong.
+
+<Swatches tokens={[
+  ["brand", "CTAs, links, highlights"],
+  ["brand-hover", "Hover fill of orange buttons and icons"],
+  ["ink", "Footer, badges, dark UI"],
+  ["ink-deep", "Dark sections"],
+  ["ink-raised", "Cards on ink"],
+  ["on-ink-muted", "Secondary text on ink"],
+  ["accent-industry", "Industry section"],
+  ["accent-pulse", "Pulse / AI answers"],
+  ["tag", "Category tags"],
+  ["danger", "Errors"],
+]} />
+
+## Type scale and line spacing
+
+Outfit for the interface, Inter for article body text (`.article`). Every style has a fixed size **and line height**: never set `leading-*` in a component.
+
+**Line-height rule:** titles 1.1–1.3 · interface text 1.4–1.5 · reading text 1.6 (article body 1.75).
+
+<TypeScale rows={[
+  ["text-display", "Page and article titles", "bold", "Open source AI faces a new urgency"],
+  ["text-h1", "Section headings", "semibold", "Expert insights and conversations on tech trends"],
+  ["text-h2", "Article H2, small-screen section headings", "bold", "Where the missing layer lives"],
+  ["text-h3", "Card titles", "bold", "Data context is the missing layer for agentic AI, and why it matters"],
+  ["text-h4", "Small titles, author names, event names", "semibold", "Mark Boyd"],
+  ["text-body-lg", "Intros, lead text", "regular", "Get a weekly roundup of FOST articles, talks and events in your inbox."],
+  ["text-body", "Body text, video titles", "medium", "Thoughts on the Future of Software: Alex Williams on the rise of the prosumer builder"],
+  ["text-body-sm", "Excerpts, interface text", "regular", "An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona."],
+  ["text-caption", "Meta: author, read time", "medium", "Mark Boyd · 10 min read"],
+  ["text-overline", "Tags and labels, uppercase", "medium", "DIGITAL RESILIENCE"],
+]} />
+
+## Spacing
+
+Seven named steps. Components use these names (`p-card`, `gap-stack`, `gap-grid`, `mb-block`, `py-section`), never raw numbers like `p-5` or `gap-6`.
+
+<SpacingScale rows={[
+  ["inline", "Icon ↔ text, tags in a row, buttons side by side"],
+  ["stack", "Between elements inside a card: tag → title → excerpt → meta"],
+  ["card", "Padding inside every card, on all four sides"],
+  ["grid", "Between cards in grids, lists and carousels"],
+  ["block", "Page top under the navbar, heading → content, main column ↔ sidebar"],
+  ["section-sm", "Section top and bottom padding on phones"],
+  ["section", "Section top and bottom padding from tablet up"],
+]} />
+
+### Spacing rules
+
+1. **Text never sits closer to a card's edge than the card padding (24px).** Padding goes on the card's content wrapper; line limits go on the text element itself, never on an element that has padding (that is what let video titles spill out of their cards).
+2. **Inside a card, everything is spaced by `stack` (12px).** The meta line is pushed to the bottom with `mt-auto` so cards in a row line up.
+3. **Between cards, always `grid` (24px)**, in every grid, list and carousel.
+4. **Sections breathe the same everywhere:** `section` (48px) top and bottom, `section-sm` (32px) on phones; `block` (32px) under each section header.
+5. **No doubled gaps.** Two sections in a row with the same background share one gap (applied automatically).
+6. **Every page starts the same way:** 32px (`block`) under the navbar, 32px between the page title and its content, `section` before the footer.
+7. **One left edge.** Tags, title, byline, image, article text and share bar all start at the same x. Article text is capped at 760px but never centred.
+8. **Checked automatically.** `npm run check:spacing` fails when a raw number is used for layout. Exceptions: padding inside primitives (buttons, tags, inputs), control padding up to 16px, and optical nudges of 2px or less.
+
+## Shape and depth
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `rounded-control` | 8px | Inputs, navbar buttons |
+| `rounded-card` | 16px | Cards, sidebars |
+| `rounded-panel` | 24px | Large promo panels |
+| `rounded-full` | pill | CTAs, tags, section labels |
+| `shadow-card` / `shadow-card-hover` | soft black | Cards at rest / on hover |
+| `shadow-brand` | orange glow | Primary button hover |
+| `container-page` | max 1280px, 16/32px gutters | Every section's content width |
+
+Breakpoints are Tailwind's defaults: `sm` 640px, `md` 768px, `lg` 1024px, `xl` 1280px.

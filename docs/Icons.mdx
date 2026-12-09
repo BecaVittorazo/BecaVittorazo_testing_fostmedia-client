@@ -1,0 +1,38 @@
+import { Meta } from "@storybook/addon-docs/blocks"
+import { IconGallery, SECTION_LABEL_ICONS, ARTICLE_ICONS, PULSE_ICONS, LOGOS, UNUSED } from "./IconGallery"
+
+<Meta title="Foundations/Icons" />
+
+# Icons and logos
+
+Every icon and logo the site uses, shown on the background it sits on. **Download** saves the SVG; **Open** shows it in a new tab. All files live in the repo's `public/` folder with the same names.
+
+**Rules**
+
+- Section labels are always a dark (or orange) pill, so they use the original icon (white parts) in both themes. The `-dark` twins (white parts in two tones of black, #111525 and #4B5263) are kept as spares for a white pill.
+- New icons are SVG, about 18px high in use, and get both versions before they ship.
+- Logos are 44px high everywhere, width from their proportions (see the Logo rule in `DESIGN.md`).
+
+## Section label icons
+
+<IconGallery items={SECTION_LABEL_ICONS} />
+
+## Article labels
+
+<IconGallery items={ARTICLE_ICONS} />
+
+## Pulse
+
+<IconGallery items={PULSE_ICONS} />
+
+## Logos
+
+<IconGallery items={LOGOS} />
+
+## Not used anymore
+
+These files are still in `public/` but nothing on the site uses them. They can be deleted:
+
+<ul>{UNUSED.map((f) => <li key={f}><code>{f}</code></li>)}</ul>
+
+Webinar icons (`agentic-icon.svg`, `corporate-icon.svg`, `embeded-icon.svg`, `APIs-icon.png`, `APis-AI-icon.png`, `logo_fost.svg`) belong to the `/webinars` page, which has not moved to the design system yet.

@@ -1,0 +1,792 @@
+{
+ "_note": "Snapshot of the FOSTBeat CMS taken 4 Dec 2026 for the Storybook preview. Images are local copies in .storybook/public/cms.",
+ "posts": [
+  {
+   "id": 259,
+   "documentId": "ch3u1gbzdcpkh27f4wb5ufnk",
+   "Title": "Open source AI faces a new urgency",
+   "Slug": "open-source-ai-reaches-a-new-urgency",
+   "Excerpt": "An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona on 26 October, 2026. AI leaders warned that there is concerted global effort at present to control the AI agenda amongst a handful of US-based players. New strategies to enable AI technologies to be a global resource for all are needed.",
+   "publishedAt": "2026-11-26T22:22:39.513Z",
+   "Is_Featured": true,
+   "Featured_Image": {
+    "url": "cms/card-open-source-ai-reaches-a-new-urgency.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Digital Resilience"
+    }
+   ],
+   "authors": {
+    "Name": "Mark",
+    "Lastname": "Boyd"
+   },
+   "readTime": "10 min read"
+  },
+  {
+   "id": 258,
+   "documentId": "olz278mhtx5xa7mt5vkrt66y",
+   "Title": "Data context is the missing layer for agentic AI",
+   "Slug": "data-context-agentic-ai",
+   "Excerpt": "An advisor that misreads context gives a wrong answer that a human can catch (maybe). An AI agent that misreads context gives a wrong action, already executed. How do you avoid this?",
+   "publishedAt": "2026-11-25T07:52:23.208Z",
+   "Is_Featured": true,
+   "Featured_Image": {
+    "url": "cms/card-data-context-agentic-ai.jpg"
+   },
+   "categories": [
+    {
+     "Title": "MCP & Context"
+    }
+   ],
+   "authors": {
+    "Name": "Kseniia",
+    "Lastname": "Ilchenko"
+   },
+   "readTime": "6 min read"
+  },
+  {
+   "id": 253,
+   "documentId": "v1w7r1yi177wel0qom7v4sfb",
+   "Title": "They call it the \"dumbbell problem\", and everyone is facing it",
+   "Slug": "the-dumbbell-problem",
+   "Excerpt": "With AI in the software development and API development lifecycle, we now have one end where product and feature discovery slows down. On the other end, bottlenecks are created as pull requests increase by 10X. Welcome to the dumbbell problem.",
+   "publishedAt": "2026-11-23T16:16:48.330Z",
+   "Is_Featured": true,
+   "Featured_Image": {
+    "url": "cms/card-the-dumbbell-problem.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    },
+    {
+     "Title": "MCP & Context"
+    }
+   ],
+   "authors": {
+    "Name": "Mark",
+    "Lastname": "Boyd"
+   },
+   "readTime": "11 min read"
+  },
+  {
+   "id": 210,
+   "documentId": "hu311zg02o93qn542q8drpot",
+   "Title": "Beyond the Pilot: Leading the Autonomous Enterprise in the Agentic Era",
+   "Slug": "beyond-the-pilot-leading-the-autonomous-enterprise-in-the-agentic-era",
+   "Excerpt": "Su Jella explores the rise of the Sovereign Autonomous Enterprise, dissecting why Black Box Dependency is the greatest strategic risk of 2026 and how leaders can build resilient, independent AI ecosystems that respect regional data residency without sacrificing innovation.",
+   "publishedAt": "2026-11-13T19:05:01.352Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-beyond-the-pilot-leading-the-autonomous-enterprise-in-the-agentic-era.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Generative AI & LLM"
+    }
+   ],
+   "authors": {
+    "Name": "Su",
+    "Lastname": "Jella"
+   },
+   "readTime": "8 min read"
+  },
+  {
+   "id": 176,
+   "documentId": "njimewuxy7r5kcqwse7c1at1",
+   "Title": "From API Governance to API Intelligence: Preparing for the AI-Driven API Economy",
+   "Slug": "api-intelligence-to-governance-ai-api-economy",
+   "Excerpt": "APIs have evolved far beyond simple technical interfaces; they are now critical business enablers powering modern digital ecosystems. In today’s fast-paced, AI-driven environment, building APIs that are high-value, performant, and secure is only part of the equation. Equally important is governing these APIs smartly to unlock their full potential",
+   "publishedAt": "2026-11-09T20:14:12.434Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-api-intelligence-to-governance-ai-api-economy.jpg"
+   },
+   "categories": [
+    {
+     "Title": "AI & API Security"
+    },
+    {
+     "Title": "API Strategy & Practice"
+    }
+   ],
+   "authors": {
+    "Name": "Harsha",
+    "Lastname": "Chelle"
+   },
+   "readTime": "7 min read"
+  },
+  {
+   "id": 173,
+   "documentId": "jfrg77lkbfz7845hbhkhw61q",
+   "Title": "Welcome to FOSTBeat",
+   "Slug": "welcome-to-fostbeat",
+   "Excerpt": "An overview of the new tech media site FOSTBeat and its four working principles.",
+   "publishedAt": "2026-11-08T17:41:31.341Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-welcome-to-fostbeat.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Opinions & Editorial"
+    }
+   ],
+   "authors": {
+    "Name": "Mark",
+    "Lastname": "Boyd"
+   },
+   "readTime": "8 min read"
+  },
+  {
+   "id": 165,
+   "documentId": "l2xpg5xk09pib6lmnbumrgg1",
+   "Title": "Postman’s agent gateway cut exposed tools from 104 to 4",
+   "Slug": "postman-agent-gateway-cut-exposed-tools",
+   "Excerpt": "Get the latest information from the world of APIs from the apidays newsletter",
+   "publishedAt": "2026-11-07T15:20:44.399Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-postman-agent-gateway-cut-exposed-tools.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Opinions & Editorial"
+    }
+   ],
+   "authors": {
+    "Name": "FOST",
+    "Lastname": "Team"
+   },
+   "readTime": "10 min read"
+  },
+  {
+   "id": 162,
+   "documentId": "rb1lc5gn66hxh4w3qid36ky2",
+   "Title": "Designing for Change: How UX Can Help Solve the Climate Crisis",
+   "Slug": "sustainable-ux-digital-carbon-footprint",
+   "Excerpt": "In today’s rapidly evolving digital world, the intersection of technology and sustainability has never been more critical. As a UX expert and sustainability innovator, I am passionate about transforming how technology drives climate action. This article explores how user experience (UX) design, often misunderstood as merely making apps easier to use, can actually become a […]",
+   "publishedAt": "2026-11-07T15:06:40.575Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-sustainable-ux-digital-carbon-footprint.jpg"
+   },
+   "categories": [
+    {
+     "Title": "GreenIT"
+    }
+   ],
+   "authors": {
+    "Name": "Julie",
+    "Lastname": "Schiller"
+   },
+   "readTime": "7 min read"
+  },
+  {
+   "id": 161,
+   "documentId": "hd74tacfnesf5jqaan04v89b",
+   "Title": "How (Not) to Run a GraphQL Stewardship Group",
+   "Slug": "graphql-stewardship-best-practices-alphasense",
+   "Excerpt": "GraphQL is rapidly becoming a core technology for modern APIs, yet managing its adoption and evolution within complex organizations remains a significant challenge. In this article, I will share my experience and lessons learned from leading a GraphQL stewardship group at AlphaSense, distilled from my presentation at apidays Helsinki & North 2025. I aim to […]",
+   "publishedAt": "2026-11-07T15:05:44.953Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-graphql-stewardship-best-practices-alphasense.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    }
+   ],
+   "authors": {
+    "Name": "Gadiel",
+    "Lastname": "Cruz"
+   },
+   "readTime": "9 min read"
+  },
+  {
+   "id": 160,
+   "documentId": "gzqqryu6tgut86w3i0xrygnr",
+   "Title": "Build Cost Effective Asynchronous GraphQL APIs Using Serverless",
+   "Slug": "build-cost-effective-asynchronous-graphql-apis-serverless",
+   "Excerpt": "At apidays New York, I had the opportunity to share insights from my work and research on a topic that’s close to my day-to-day engineering practice: building cost-effective asynchronous GraphQL APIs using serverless technologies. As a senior engineer with a deep focus on cloud computing, much of my work revolves around exploring the potential of serverless […]",
+   "publishedAt": "2026-11-07T15:05:15.465Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-build-cost-effective-asynchronous-graphql-apis-serverless.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    }
+   ],
+   "authors": {
+    "Name": "Balaji",
+    "Lastname": "Thadagam Kandavel"
+   },
+   "readTime": "8 min read"
+  },
+  {
+   "id": 159,
+   "documentId": "mrpljwq722xql0l946uh4siu",
+   "Title": "TMForum's AsyncAPIs For a New Era of Event-Driven Architecture",
+   "Slug": "ai-agents-asyncapi-conversational-interfaces-event-streams",
+   "Excerpt": "In the rapidly evolving landscape of telecommunications, the adoption of asynchronous APIs marks a crucial shift towards event-driven architecture. This article delves into the insights shared by Naresh Jain, Founder and CEO of Specmatic, and Pierre Gauthier, Chief API Architect at TM Forum, during their presentation at Apidays Paris 2024.",
+   "publishedAt": "2026-11-07T15:04:39.387Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-ai-agents-asyncapi-conversational-interfaces-event-streams.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    },
+    {
+     "Title": "Open Technologies & Open Digital Ecosystems"
+    }
+   ],
+   "authors": {
+    "Name": "Naresh",
+    "Lastname": "Jain"
+   },
+   "readTime": "7 min read"
+  },
+  {
+   "id": 158,
+   "documentId": "zxfmw412fkovzrqugiw0cd97",
+   "Title": "APIs in the Agentic World: Navigating the Future of AI Agents",
+   "Slug": "ai-agents-llm-apis-ronak-shah-aws-future",
+   "Excerpt": "We're standing at a pivotal moment. The rise of AI agents and Large Language Models (LLMs) isn't just a technological shift; it's fundamentally reshaping how we think about APIs and their role in digital ecosystems.",
+   "publishedAt": "2026-11-07T15:03:58.312Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-ai-agents-llm-apis-ronak-shah-aws-future.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Generative AI & LLM"
+    }
+   ],
+   "authors": {
+    "Name": "Ronak",
+    "Lastname": "Shah"
+   },
+   "readTime": "10 min read"
+  },
+  {
+   "id": 157,
+   "documentId": "czlxgtqptlwu20y265zv6x9h",
+   "Title": "Building Enterprise-Ready Agentic AI Workflows: Why Standards and Human Oversight Matter",
+   "Slug": "building-enterprise-ready-agentic-ai-workflows-why-standards-and-human-oversight-matter",
+   "Excerpt": "As enterprises move beyond pilot programs to production-grade Agentic AI, they face a dual challenge: fragmentation and risk. Isolated AI agents create data silos, while full autonomy introduces compliance and accuracy risks.",
+   "publishedAt": "2026-11-07T15:03:19.390Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-building-enterprise-ready-agentic-ai-workflows-why-standards-and-human-oversight-matter.jpg"
+   },
+   "categories": [
+    {
+     "Title": "Generative AI & LLM"
+    }
+   ],
+   "authors": {
+    "Name": "Balaji",
+    "Lastname": "Sundara"
+   },
+   "readTime": "9 min read"
+  },
+  {
+   "id": 156,
+   "documentId": "onih987opp8lldkbphp1ru8b",
+   "Title": "4 Identity Factors You Didn't Know You Needed to Support Large Organizations in Your SaaS",
+   "Slug": "identity-factors-support-large-organizations-saas",
+   "Excerpt": "Building a successful Software as a Service (SaaS) platform is an exciting journey, especially when your product begins to gain traction and attract a diverse user base. Whether you started with a simple idea to solve a unique problem or are scaling an existing service, one inevitable challenge emerges as you grow: supporting large organizations […]",
+   "publishedAt": "2026-11-07T15:00:11.463Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-identity-factors-support-large-organizations-saas.jpg"
+   },
+   "categories": [
+    {
+     "Title": "AI & API Security"
+    }
+   ],
+   "authors": {
+    "Name": "Daizen",
+    "Lastname": "Ikahara"
+   },
+   "readTime": "7 min read"
+  },
+  {
+   "id": 154,
+   "documentId": "r2a3nl6lh0qtjg4vxg0zduwi",
+   "Title": "Why Businesses Need APIs for EU Digital Identity",
+   "Slug": "apis-for-eu-digital-identity",
+   "Excerpt": "Integrating APIs for EU Digital Identity (EUDI) is pivotal for businesses aiming to enhance security, streamline operations, and ensure compliance. By 2030, the EU anticipates that 80% of its citizens, approximately 750 million people, will be utilizing digital identities. Such APIs facilitate effortless customer identity verification, reducing fraud and simplifying onboarding processes.",
+   "publishedAt": "2026-11-07T14:58:49.405Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-apis-for-eu-digital-identity.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    }
+   ],
+   "authors": {
+    "Name": "Omer",
+    "Lastname": "Shafiq"
+   },
+   "readTime": "7 min read"
+  },
+  {
+   "id": 153,
+   "documentId": "vd321qks8irj3tnsnivvymq5",
+   "Title": "From LLMs to MCPs: The Next API Security Battleground",
+   "Slug": "from-llms-to-mcps-the-next-api-security-battleground",
+   "Excerpt": "We’re still some way off from Artificial Intelligence (AI) achieving the singularity i.e. intelligence that surpasses humans. But it’s evolving at a far faster pace than previously anticipated. When ChatGPT burst onto the scene, it was thought AI would take decades to achieve the same level of intelligence as a human but that could now […]",
+   "publishedAt": "2026-11-07T14:57:57.299Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-from-llms-to-mcps-the-next-api-security-battleground.jpg"
+   },
+   "categories": [
+    {
+     "Title": "AI & API Security"
+    }
+   ],
+   "authors": {
+    "Name": "Mohammad",
+    "Lastname": "Ismail"
+   },
+   "readTime": "5 min read"
+  },
+  {
+   "id": 152,
+   "documentId": "vklmzy8yprky8y375u96fzcu",
+   "Title": "Unlocking Dynamic Frontend Development in Jupyter with JSON Schema",
+   "Slug": "jupyter-with-json-schema",
+   "Excerpt": "Jupyter is widely known for enabling data scientists and engineers to build, test, and iterate in a flexible, language-agnostic environment. But behind the scenes, configuring and launching kernels for various compute environments—like Spark or Python—requires precision and customization. In this article, we’ll explore how my team at Apple is using JSON Schema to unlock a […]",
+   "publishedAt": "2026-11-07T14:57:21.026Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-jupyter-with-json-schema.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    },
+    {
+     "Title": "Open Technologies & Open Digital Ecosystems"
+    }
+   ],
+   "authors": {
+    "Name": "Neha",
+    "Lastname": "Singla"
+   },
+   "readTime": "4 min read"
+  },
+  {
+   "id": 151,
+   "documentId": "vrxk6f07hifqn60z7wjv0sfd",
+   "Title": "Build for ALL of Your Users: A Deep Dive Into Designing User-Centric APIs",
+   "Slug": "designing-apis-for-users-and-their-users",
+   "Excerpt": "APIs form the backbone of modern digital products, enabling seamless communication between services and powering countless applications we rely on daily. Yet, despite their critical importance, I’ve often noticed a recurring issue: many APIs aren’t designed with the end users in mind. This disconnect frequently leads to frustrating experiences—not only for developers but ultimately for […]",
+   "publishedAt": "2026-11-07T14:56:42.575Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-designing-apis-for-users-and-their-users.jpg"
+   },
+   "categories": [
+    {
+     "Title": "API Strategy & Practice"
+    }
+   ],
+   "authors": {
+    "Name": "Anthony",
+    "Lastname": "Lusardi"
+   },
+   "readTime": "6 min read"
+  }
+ ],
+ "articles": [
+  {
+   "id": 259,
+   "documentId": "ch3u1gbzdcpkh27f4wb5ufnk",
+   "Title": "Open source AI faces a new urgency",
+   "Slug": "open-source-ai-reaches-a-new-urgency",
+   "Excerpt": "An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona on 26 October, 2026. AI leaders warned that there is concerted global effort at present to control the AI agenda amongst a handful of US-based players. New strategies to enable AI technologies to be a global resource for all are needed.",
+   "publishedAt": "2026-11-26T22:22:39.513Z",
+   "Is_Featured": true,
+   "Featured_Image": {
+    "url": "cms/hero-open-source-ai-reaches-a-new-urgency.jpg",
+    "alternativeText": "Photo of Sasha Costanza-Chock at Open Technology Research Symposium Barcelona 2026"
+   },
+   "categories": [
+    {
+     "Title": "Digital Resilience"
+    }
+   ],
+   "authors": {
+    "Name": "Mark",
+    "Lastname": "Boyd",
+    "Role": "Managing Editor",
+    "Company": "FOSTBeat",
+    "Avatar": {
+     "url": "cms/avatar-mark.jpg"
+    }
+   },
+   "readTime": "10 min read",
+   "Content": "<p>&nbsp;</p><p><strong>An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona on 26 October, 2026. AI leaders warned that there is concerted global effort at present to control the AI agenda amongst a handful of US-based players. New strategies to enable AI technologies to be a global resource for all are needed.</strong></p><h2>\"Key moment of enclosure\"</h2><p>In the Barcelona Open Technology Research Symposium opening keynote, <a href=\"https://www.linkedin.com/in/sashacostanzachock/\">Sasha Costanza-Chock</a> warned that we are in a \"key moment of enclosure\" where large, US-based AI providers are seeking to capture global audiences into relying solely on their AI products. The warning was amplified by the Director of the Spanish Agency for Artificial Intelligence Supervision (AESIA), Alberto Gago Fernandez, who agreed that \"All these big tech leaders are trying to kill open source when really it is the innovation source that can bring AI to everyone”.</p><figure><img src=\"cms/inline-OTR_2_3439ac71d0.jpg\" alt=\"Photo of Sasha Costanza-Chock and Renata Ávila Pinto at Open Technology Research Symposium Barcelona 2026\"><figcaption>Sasha Costana-Chock interviewed by Renata Ávila Pinto at Open Technology Research Symposium, October 2026</figcaption></figure><p>&nbsp;</p><p>Costanza-Chock told attendees, predominantly from the AI research community and visitors to Barcelona who had arrived ahead of MozFest being held later in the same week, that it was necessary to \"push back on the narrative that open source AI is not safe\". They gave an example of Chinese models, which some fear have back doors to share data with Chinese authorities.&nbsp;</p><p>\"But if it is open code, you can review the code and remove the back doors if they have installed them\", Costanza-Chock proposed.</p><h2>Are there really backdoors in Chinese open source AI?</h2><p><a href=\"https://journals.sagepub.com/doi/10.1177/20539517241227873\">Researchers have pointed out</a> that framing the \"AI arms race\" is inherently racist: creating \"a clash of civilisations\" narrative in which US, Europe and others are seen as in direct competition with China, drawing on a history of anti-Asian sentiment. The 'arms race' framing, they demonstrate is \"unnecessarily polarising and undermines safe and ethical artificial intelligence (AI) development\". They recommend finding \"alternative narratives to the AI ‘arms race’ rhetoric to promote better and safer AI development and governance.\"</p><p>In any case, while there may be AI security concerns with using Chinese open source AI models, practitioners are yet to find examples that justify the concerns. Hacking from US-based AI has been more common.</p><p>John Cloud, Founder and CEO of belix.ai (based in Colorado) <a href=\"https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/\">recently wrote:</a><br>\"<i>Chinese AI models</i> deserve serious scrutiny, particularly around data residency, censorship, security controls and potential government access. But those concerns should not be converted into a factual claim that <strong>Chinese models</strong> contain government backdoors when the publicly documented evidence cited here does not establish one. At the same time, documented control failures involving <strong>U.S. frontier models</strong> show why AI security should be based on observable behavior and architecture rather than nationality.\"</p><figure><img src=\"cms/inline-John_Cloud_security_concerns_13a136bc2b.jpg\" alt=\"Screenshot from John Cloud article on LinkedIn listing AI security concerns from AI and US models\"><figcaption>John Cloud's assessment of AI security concerns between China and US (Source: <a href=\"https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/\">https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/</a>)</figcaption></figure><p>&nbsp;</p><p>This debate was echoed by Costanza-Chock and Gago at the Open Technology Research Symposium, with Gago arguing \"Why would we believe OpenAI on cybersecurity when they are the ones hacking?!\"</p><h2>Enterprises looking at on-prem, open source AI</h2><p>At FOST London in September 2026, several AI security and governance startup leaders shared that they were often in conversations with enterprises interested in open source AI being managed on-premises. They indicated a particular increase in interest after the <a href=\"https://incidentdatabase.ai/cite/1604/\">OpenAI Hugging Face hacking incident</a> in July, 2026.</p><p>In Europe, that has been a concern amongst banks and large enterprises for some time. As early as March, the AI leader at one European bank told me:<br><i>\"We've deployed a fully on-premise AI platform (air-gapped, no cloud dependency) with dedicated GPU infrastructure. This was a deliberate architectural choice – in a regulated banking environment, data sovereignty comes first, and it fundamentally changes the cost equation vs. cloud-based AI. Our stack runs open-source LLM models locally (mixture-of-experts architecture), which means zero per-token costs after the initial CapEx investment.\"</i></p><p>It is mindset that is growing amongst banks in particular. In early November 2026, Craig Hale reported for Tech Radar that neobank Revolut had migrated from Claude to Z.ai, but primarily to control costs rather than to ensure sovereignty or protect against security threats from data hoovering by the US model providers.&nbsp;</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_17_38_07_39d9cbc76a.jpg\" alt=\"Screenshot from TechRadar article\"><figcaption>Source: <a href=\"https://www.techradar.com/pro/we-were-highly-skeptical-about-the-cost-of-ai-revolut-reveals-it-cut-ai-coding-costs-by-cutting-out-claude-entirely\">https://www.techradar.com/pro/we-were-highly-skeptical-about-the-cost-of-ai-revolut-reveals-it-cut-ai-coding-costs-by-cutting-out-claude-entirely</a></figcaption></figure><p>&nbsp;</p><p>Hardware suppliers are also keen to meet demand for more sovereign and open source architectures. In July, <a href=\"https://www.wired.com/story/mac-mini-availability/\">Apple confirmed to Wired magazine</a> that demand for their newly released Mac Minis was \"fueled by a boom in people using the compact computer for local AI workloads\"&nbsp;</p><p>Others, like <a href=\"https://www.lucebox.com/\">Lucebox</a> and <a href=\"https://frame.work/es/en\">Frame.work</a> are releasing new desktop machines specifically targeting users who are looking to manage their own open source AI.&nbsp;</p><p>\"Many of our buyers at Lucebox are developers and small software teams who run coding agents on open models,\" shared Alessandro Puppo, Co-founder of <a href=\"https://lucebox.com\">Lucebox</a>. \"The largest orders come from companies: a healthcare IT company ordered eight machines to run as one cluster, and another company ordered five this month. We have also sold to a research lab and to a lawyer. What they share is that they want the model and their data on hardware they own, and open models are now good enough for that work.\"</p><p>In their market positioning, Lucebox lean into the trend of a shift towards owning the infrastructure and AI models you are running, rather than \"renting\" and increasing the power imbalances and reliance on AI frontier model providers. Their new hardware is focused on delivery in early 2027:</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_17_53_37_cc2d00ca9d.jpg\" alt=\"Screenshots from Lucebox website\"><figcaption>Hardware trend alert: How Lucebox are marketing the shift to on-prem open source AI.</figcaption></figure><h2>Open source AI as digital resilience</h2><p>“You can’t be sovereign over everything, but strengthening your digital resilience is already a very good place to start. It’s a gradual process: every organisation can gain a little more control and adaptability, day by day, and encourage others to take that journey too,\" said Adélaïde Hervagault, Program Manager at <a href=\"https://digitalresilienceeurope.org/\">Digital Resilience Europe</a>, which we be held as part of <a href=\"https://www.joinfost.io/events/paris\">FOST Paris</a> in December 2026.</p><p>\"It’s encouraging to see organisations across Europe, in both the public and private sectors, increasingly engaging with these questions [of digital resilience and sovereignty],\" she continued.</p><p>\"Open source AI can contribute to this effort by giving organisations more ways to understand, adapt and develop the technologies they use. It cannot guarantee sovereignty on its own, but it can help organisations strengthen their resilience and move forward at their own pace.”</p><p>The G7 — the intergovernmental political and economic forum consisting of Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — also strengthened their position at their gathering in Evian, France in 2026, <a href=\"https://www.entreprises.gouv.fr/files/files/Actualites/2026/g7/vision-AI-openness-opportunities-and-shared-language.pdf\">recognising</a> \"AI openness has been an essential contributor to our economies, fostering innovation and cooperation, and broadening access to technologies for companies and communities.\"</p><p><a href=\"https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf\">OpenForum Europe's October 2026 report by Eléonore Daxhelet (OFE) and Sofia Linna (OFE) on open source policies and legal frameworks</a> also warned that individual European governments would not be able to match the proprietary frontier models from US providers. &nbsp;\"Open source AI circumvents this by enabling Member States to pool resources, share model development costs, and build on each other's work rather than starting from scratch. The EU's Apply AI Strategy therefore promotes a 'buy European' approach and encourages coordinated actions within the EU, focusing on open source AI solutions\". For the most part, the EU is focused at present on supporting open source AI adoption amongst the public sector.</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_18_00_22_a460f5834c.jpg\" alt=\"Screenshot from the OpenForum Europe report\"><figcaption>Source: <a href=\"https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf\">https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf</a></figcaption></figure><h2>Open source AI: More than just LLM choice</h2><p>And while there is the growing interest in self-hosting open source &nbsp;LLM amongst businesses and other organisations, there is also a large dependence on other open source AI components globally.</p><p>In Europe, the <a href=\"https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf\">Technology Sovereign Fund's recent 5-year impact evaluation report</a> found that \"Of companies using AI, 89% rely on open source software for their AI infrastructure. Not only AI systems build on open source: AI agents, too, constantly pull in open packages when they generate code. At the same time, AI puts open source maintainers under extreme pressure. Finding vulnerabilities has become much easier, but fixing them has not.\"</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_18_04_23_74169825dc.jpg\" alt=\"Screenshot from the Sovereign Tech Agency report\"><figcaption>Source: <a href=\"https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf\">https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf</a></figcaption></figure><h2>Open source AI: A strategic approach</h2><p>Gago described at the Open Technology Research Symposium how the Spanish agency is trying to support open source AI at present. AESIA is based in A Coruña, in northern Spain, where &nbsp;the Tower of Hercules lighthouse is located. Like the Tower, Gago says AESIA seeks to be a beacon, \"shining the light to develop AI responsibly\".</p><figure><img src=\"cms/inline-330px_Torre_de_Hercules_Dives_Gallaecia2012_62_2812701420_ea1c31ff6d.jpg\" alt=\"Tower of Hercules\"><figcaption>Alberto Gago, Director at AESIA, likens the AI agencies role to that of the Tower of Hercules lighthouse, shining a light on potential AI dangers that impact society and fundamental rights (Source: <a href=\"https://en.wikipedia.org/wiki/Tower_of_Hercules\">https://en.wikipedia.org/wiki/Tower_of_Hercules</a>)</figcaption></figure><p>To aid this, open source AI and other implementers can draw on a <a href=\"https://aesia.digital.gob.es/en/guides\">collection of guidelines in English and Spanish</a> that describe how to build AI aligned with Spanish and European regulations. At present, the focus is on reducing negative impacts in security, health and fundamental human rights.</p><p>Gago also pointed to new open source funding models that supported small open source teams. For example, Spain's Cybersecurity Institute had introduced a new procurement process that allowed open source builders to create solutions in an iterative process in collaboration with the institute, rather than having to build first and then try and sell the complete product through the procurement submission process. This acknowledged the limited capital often available to open source builders at the start of their projects.</p><p>Costanza-Chock also proposed some concrete actions that can be taken by those focused on the future of software technologies.</p><ul><li><i><strong>Build the evidence-base:</strong></i> They mentioned the need for AI incident trackers like the <a href=\"https://incidentdatabase.ai/\">AI Incident Database</a> to be supported by AI researchers, with the academic community helping document the harms and demonstrating how open systems can function. &nbsp;</li><li><i><strong>Build communities:</strong></i> &nbsp;Costanza-Chock also spoke of the need for more partnerships between communities, governments, NGOs and open source tech.</li><li><i><strong>Influence public policy:</strong></i> And with the evidence-base, communities can then seek to influence public policy to better support and recognise the value of open source AI.</li></ul><p>With these strategies, Costanza-Chock urges, we can envision \"a world where many actors are able to modify and build on AI technology\".</p><h2>INTO ACTION</h2><div>\n<style>\n.fbb-action{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-icon:#ff5900;--fbb-num:#fff;--fbb-card:#fcfcfa;--fbb-fg:#252525;--fbb-muted:#5a5a5a;--fbb-line:#efe4dd;--fbb-shadow:0 8px 24px rgba(17,21,37,.07);\n margin:32px 0;background:var(--fbb-card);border:1px solid var(--fbb-line);border-radius:10px;box-shadow:var(--fbb-shadow);padding:clamp(22px,4vw,34px);font-family:\"Inter\",inherit;color:var(--fbb-fg)}\n:is([data-theme=\"dark\"],.dark) .fbb-action{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-icon:#ff9a5c;--fbb-num:#111525;--fbb-card:#161d33;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2;--fbb-line:#28314f;--fbb-shadow:none}\n.fbb-action__list{list-style:none;margin:0;padding:0;counter-reset:fbb-step}\n.fbb-action__item{display:grid;grid-template-columns:30px 1fr;column-gap:16px;row-gap:4px;align-items:center;padding:18px 0;border-top:1px solid var(--fbb-line)}\n.fbb-action__item:first-child{border-top:0}\n.fbb-action__item::before{counter-increment:fbb-step;content:counter(fbb-step);grid-row:1;grid-column:1;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--fbb-g1),var(--fbb-g2));color:var(--fbb-num);font-weight:700;font-size:14px;line-height:1}\n.fbb-action__item p{grid-row:1;grid-column:2;margin:0;color:var(--fbb-muted);font-size:16px;line-height:24px;min-width:0}\n</style>\n<aside class=\"fbb-action\">\n <ol class=\"fbb-action__list\">\n <li class=\"fbb-action__item\"><p>Use and contribute to AI incident trackers like the <a href=\"https://incidentdatabase.ai/\">AI Incident Dataset</a>.</p></li>\n <li class=\"fbb-action__item\"><p>Consider testing and calculating costs involved in running an on-prem, open source model for your AI-related activities. This might be especially important if you are working in an enterprise in a regulated industry. Tools like <a href=\"https://artificialanalysis.ai/\">Artificial Analysis</a> will let you go down the rabbit hole of testing and comparing various models.</p></li>\n <li class=\"fbb-action__item\"><p>Consider how you allocate team time to maintaining and contributing to the open source AI you rely on in your production work.</p></li>\n <li class=\"fbb-action__item\"><p>If you are building AI in Europe, <a href=\"https://aesia.digital.gob.es/en/guides\">download and review the guidelines</a> created by AESIA.</p></li>\n <li class=\"fbb-action__item\"><p>Attend sessions at <a href=\"https://digitalresilienceeurope.org/\">Digital Resilience Europe</a> as part of your <a href=\"https://www.joinfost.io/events/paris\">FOST Paris</a> participation plan ;)</p></li>\n </ol>\n</aside></div><p><i>Barcelona's Open Technology Week is an annual event co-organized by </i><a href=\"https://ajuntament.barcelona.cat/en/\"><i>Barcelona City Council</i></a><i>, </i><a href=\"https://decidim.org/\"><i>Decidim</i></a><i>, </i><a href=\"https://canodrom.barcelona/\"><i>Canòdrom – Ateneu d'Innovació Democràtica</i></a><i>, Mozilla Foundation, &nbsp;</i><a href=\"https://xnet-x.net\"><i>Xnet</i></a><i>, </i><a href=\"https://accentobert.cat/\"><i>Accent Obert</i></a><i>, &nbsp;</i><a href=\"https://4d.cat/conferencia/\"><i>4D Conference</i></a><i>, in collaboration with the </i><a href=\"https://opentechresearch.org/\"><i>Open Technology Symposium</i></a><i>.</i></p><p>For more from Sasha Costanza-Chock, check out their LinkedIn post from their MozFest attendance, held directly after the Open Technology Research Symposium. <em>(The embedded LinkedIn post is not shown in this preview copy.)</em></p>\n",
+   "html": "<p class=\"lead\"><strong>An urgent call to support more open AI systems was the central theme kicking off the Open Technology Week in Barcelona on 26 October, 2026. AI leaders warned that there is concerted global effort at present to control the AI agenda amongst a handful of US-based players. New strategies to enable AI technologies to be a global resource for all are needed.</strong></p><h2 id=\"key-moment-of-enclosure\">\"Key moment of enclosure\"</h2><p>In the Barcelona Open Technology Research Symposium opening keynote, <a href=\"https://www.linkedin.com/in/sashacostanzachock/\">Sasha Costanza-Chock</a> warned that we are in a \"key moment of enclosure\" where large, US-based AI providers are seeking to capture global audiences into relying solely on their AI products. The warning was amplified by the Director of the Spanish Agency for Artificial Intelligence Supervision (AESIA), Alberto Gago Fernandez, who agreed that \"All these big tech leaders are trying to kill open source when really it is the innovation source that can bring AI to everyone”.</p><figure><img src=\"cms/inline-OTR_2_3439ac71d0.jpg\" alt=\"Photo of Sasha Costanza-Chock and Renata Ávila Pinto at Open Technology Research Symposium Barcelona 2026\"><figcaption>Sasha Costana-Chock interviewed by Renata Ávila Pinto at Open Technology Research Symposium, October 2026</figcaption></figure><p>&nbsp;</p><p>Costanza-Chock told attendees, predominantly from the AI research community and visitors to Barcelona who had arrived ahead of MozFest being held later in the same week, that it was necessary to \"push back on the narrative that open source AI is not safe\". They gave an example of Chinese models, which some fear have back doors to share data with Chinese authorities.&nbsp;</p><p>\"But if it is open code, you can review the code and remove the back doors if they have installed them\", Costanza-Chock proposed.</p><h2 id=\"are-there-really-backdoors-in-chinese-open-source-ai\">Are there really backdoors in Chinese open source AI?</h2><p><a href=\"https://journals.sagepub.com/doi/10.1177/20539517241227873\">Researchers have pointed out</a> that framing the \"AI arms race\" is inherently racist: creating \"a clash of civilisations\" narrative in which US, Europe and others are seen as in direct competition with China, drawing on a history of anti-Asian sentiment. The 'arms race' framing, they demonstrate is \"unnecessarily polarising and undermines safe and ethical artificial intelligence (AI) development\". They recommend finding \"alternative narratives to the AI ‘arms race’ rhetoric to promote better and safer AI development and governance.\"</p><p>In any case, while there may be AI security concerns with using Chinese open source AI models, practitioners are yet to find examples that justify the concerns. Hacking from US-based AI has been more common.</p><p>John Cloud, Founder and CEO of belix.ai (based in Colorado) <a href=\"https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/\">recently wrote:</a><br>\"<i>Chinese AI models</i> deserve serious scrutiny, particularly around data residency, censorship, security controls and potential government access. But those concerns should not be converted into a factual claim that <strong>Chinese models</strong> contain government backdoors when the publicly documented evidence cited here does not establish one. At the same time, documented control failures involving <strong>U.S. frontier models</strong> show why AI security should be based on observable behavior and architecture rather than nationality.\"</p><figure><img src=\"cms/inline-John_Cloud_security_concerns_13a136bc2b.jpg\" alt=\"Screenshot from John Cloud article on LinkedIn listing AI security concerns from AI and US models\"><figcaption>John Cloud's assessment of AI security concerns between China and US (Source: <a href=\"https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/\">https://www.linkedin.com/pulse/chinese-ai-backdoor-we-havent-found-john-cloud-571xc/</a>)</figcaption></figure><p>&nbsp;</p><p>This debate was echoed by Costanza-Chock and Gago at the Open Technology Research Symposium, with Gago arguing \"Why would we believe OpenAI on cybersecurity when they are the ones hacking?!\"</p><h2 id=\"enterprises-looking-at-on-prem-open-source-ai\">Enterprises looking at on-prem, open source AI</h2><p>At FOST London in September 2026, several AI security and governance startup leaders shared that they were often in conversations with enterprises interested in open source AI being managed on-premises. They indicated a particular increase in interest after the <a href=\"https://incidentdatabase.ai/cite/1604/\">OpenAI Hugging Face hacking incident</a> in July, 2026.</p><p>In Europe, that has been a concern amongst banks and large enterprises for some time. As early as March, the AI leader at one European bank told me:<br><i>\"We've deployed a fully on-premise AI platform (air-gapped, no cloud dependency) with dedicated GPU infrastructure. This was a deliberate architectural choice – in a regulated banking environment, data sovereignty comes first, and it fundamentally changes the cost equation vs. cloud-based AI. Our stack runs open-source LLM models locally (mixture-of-experts architecture), which means zero per-token costs after the initial CapEx investment.\"</i></p><p>It is mindset that is growing amongst banks in particular. In early November 2026, Craig Hale reported for Tech Radar that neobank Revolut had migrated from Claude to Z.ai, but primarily to control costs rather than to ensure sovereignty or protect against security threats from data hoovering by the US model providers.&nbsp;</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_17_38_07_39d9cbc76a.jpg\" alt=\"Screenshot from TechRadar article\"><figcaption>Source: <a href=\"https://www.techradar.com/pro/we-were-highly-skeptical-about-the-cost-of-ai-revolut-reveals-it-cut-ai-coding-costs-by-cutting-out-claude-entirely\">https://www.techradar.com/pro/we-were-highly-skeptical-about-the-cost-of-ai-revolut-reveals-it-cut-ai-coding-costs-by-cutting-out-claude-entirely</a></figcaption></figure><p>&nbsp;</p><p>Hardware suppliers are also keen to meet demand for more sovereign and open source architectures. In July, <a href=\"https://www.wired.com/story/mac-mini-availability/\">Apple confirmed to Wired magazine</a> that demand for their newly released Mac Minis was \"fueled by a boom in people using the compact computer for local AI workloads\"&nbsp;</p><p>Others, like <a href=\"https://www.lucebox.com/\">Lucebox</a> and <a href=\"https://frame.work/es/en\">Frame.work</a> are releasing new desktop machines specifically targeting users who are looking to manage their own open source AI.&nbsp;</p><p>\"Many of our buyers at Lucebox are developers and small software teams who run coding agents on open models,\" shared Alessandro Puppo, Co-founder of <a href=\"https://lucebox.com\">Lucebox</a>. \"The largest orders come from companies: a healthcare IT company ordered eight machines to run as one cluster, and another company ordered five this month. We have also sold to a research lab and to a lawyer. What they share is that they want the model and their data on hardware they own, and open models are now good enough for that work.\"</p><p>In their market positioning, Lucebox lean into the trend of a shift towards owning the infrastructure and AI models you are running, rather than \"renting\" and increasing the power imbalances and reliance on AI frontier model providers. Their new hardware is focused on delivery in early 2027:</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_17_53_37_cc2d00ca9d.jpg\" alt=\"Screenshots from Lucebox website\"><figcaption>Hardware trend alert: How Lucebox are marketing the shift to on-prem open source AI.</figcaption></figure><h2 id=\"open-source-ai-as-digital-resilience\">Open source AI as digital resilience</h2><p>“You can’t be sovereign over everything, but strengthening your digital resilience is already a very good place to start. It’s a gradual process: every organisation can gain a little more control and adaptability, day by day, and encourage others to take that journey too,\" said Adélaïde Hervagault, Program Manager at <a href=\"https://digitalresilienceeurope.org/\">Digital Resilience Europe</a>, which we be held as part of <a href=\"https://www.joinfost.io/events/paris\">FOST Paris</a> in December 2026.</p><p>\"It’s encouraging to see organisations across Europe, in both the public and private sectors, increasingly engaging with these questions [of digital resilience and sovereignty],\" she continued.</p><p>\"Open source AI can contribute to this effort by giving organisations more ways to understand, adapt and develop the technologies they use. It cannot guarantee sovereignty on its own, but it can help organisations strengthen their resilience and move forward at their own pace.”</p><p>The G7 — the intergovernmental political and economic forum consisting of Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — also strengthened their position at their gathering in Evian, France in 2026, <a href=\"https://www.entreprises.gouv.fr/files/files/Actualites/2026/g7/vision-AI-openness-opportunities-and-shared-language.pdf\">recognising</a> \"AI openness has been an essential contributor to our economies, fostering innovation and cooperation, and broadening access to technologies for companies and communities.\"</p><p><a href=\"https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf\">OpenForum Europe's October 2026 report by Eléonore Daxhelet (OFE) and Sofia Linna (OFE) on open source policies and legal frameworks</a> also warned that individual European governments would not be able to match the proprietary frontier models from US providers. &nbsp;\"Open source AI circumvents this by enabling Member States to pool resources, share model development costs, and build on each other's work rather than starting from scratch. The EU's Apply AI Strategy therefore promotes a 'buy European' approach and encourages coordinated actions within the EU, focusing on open source AI solutions\". For the most part, the EU is focused at present on supporting open source AI adoption amongst the public sector.</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_18_00_22_a460f5834c.jpg\" alt=\"Screenshot from the OpenForum Europe report\"><figcaption>Source: <a href=\"https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf\">https://openforumeurope.org/wp-content/uploads/2026/10/osor-paper-on-progress-and-trends-2026.pdf</a></figcaption></figure><h2 id=\"open-source-ai-more-than-just-llm-choice\">Open source AI: More than just LLM choice</h2><p>And while there is the growing interest in self-hosting open source &nbsp;LLM amongst businesses and other organisations, there is also a large dependence on other open source AI components globally.</p><p>In Europe, the <a href=\"https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf\">Technology Sovereign Fund's recent 5-year impact evaluation report</a> found that \"Of companies using AI, 89% rely on open source software for their AI infrastructure. Not only AI systems build on open source: AI agents, too, constantly pull in open packages when they generate code. At the same time, AI puts open source maintainers under extreme pressure. Finding vulnerabilities has become much easier, but fixing them has not.\"</p><figure><img src=\"cms/inline-Screenshot_2026_11_08_at_18_04_23_74169825dc.jpg\" alt=\"Screenshot from the Sovereign Tech Agency report\"><figcaption>Source: <a href=\"https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf\">https://www.sovereign.tech/public/files/The-Sovereign-Tech-Agency-From-Feasibility-to-Implementation_2026.pdf</a></figcaption></figure><h2 id=\"open-source-ai-a-strategic-approach\">Open source AI: A strategic approach</h2><p>Gago described at the Open Technology Research Symposium how the Spanish agency is trying to support open source AI at present. AESIA is based in A Coruña, in northern Spain, where &nbsp;the Tower of Hercules lighthouse is located. Like the Tower, Gago says AESIA seeks to be a beacon, \"shining the light to develop AI responsibly\".</p><figure><img src=\"cms/inline-330px_Torre_de_Hercules_Dives_Gallaecia2012_62_2812701420_ea1c31ff6d.jpg\" alt=\"Tower of Hercules\"><figcaption>Alberto Gago, Director at AESIA, likens the AI agencies role to that of the Tower of Hercules lighthouse, shining a light on potential AI dangers that impact society and fundamental rights (Source: <a href=\"https://en.wikipedia.org/wiki/Tower_of_Hercules\">https://en.wikipedia.org/wiki/Tower_of_Hercules</a>)</figcaption></figure><p>To aid this, open source AI and other implementers can draw on a <a href=\"https://aesia.digital.gob.es/en/guides\">collection of guidelines in English and Spanish</a> that describe how to build AI aligned with Spanish and European regulations. At present, the focus is on reducing negative impacts in security, health and fundamental human rights.</p><p>Gago also pointed to new open source funding models that supported small open source teams. For example, Spain's Cybersecurity Institute had introduced a new procurement process that allowed open source builders to create solutions in an iterative process in collaboration with the institute, rather than having to build first and then try and sell the complete product through the procurement submission process. This acknowledged the limited capital often available to open source builders at the start of their projects.</p><p>Costanza-Chock also proposed some concrete actions that can be taken by those focused on the future of software technologies.</p><ul><li><i><strong>Build the evidence-base:</strong></i> They mentioned the need for AI incident trackers like the <a href=\"https://incidentdatabase.ai/\">AI Incident Database</a> to be supported by AI researchers, with the academic community helping document the harms and demonstrating how open systems can function. &nbsp;</li><li><i><strong>Build communities:</strong></i> &nbsp;Costanza-Chock also spoke of the need for more partnerships between communities, governments, NGOs and open source tech.</li><li><i><strong>Influence public policy:</strong></i> And with the evidence-base, communities can then seek to influence public policy to better support and recognise the value of open source AI.</li></ul><p>With these strategies, Costanza-Chock urges, we can envision \"a world where many actors are able to modify and build on AI technology\".</p><h2 id=\"into-action\">INTO ACTION</h2><div>\n<style>\n.fbb-action{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-icon:#ff5900;--fbb-num:#fff;--fbb-card:#fcfcfa;--fbb-fg:#252525;--fbb-muted:#5a5a5a;--fbb-line:#efe4dd;--fbb-shadow:0 8px 24px rgba(17,21,37,.07);\n margin:32px 0;background:var(--fbb-card);border:1px solid var(--fbb-line);border-radius:10px;box-shadow:var(--fbb-shadow);padding:clamp(22px,4vw,34px);font-family:\"Inter\",inherit;color:var(--fbb-fg)}\n:is([data-theme=\"dark\"],.dark) .fbb-action{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-icon:#ff9a5c;--fbb-num:#111525;--fbb-card:#161d33;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2;--fbb-line:#28314f;--fbb-shadow:none}\n.fbb-action__list{list-style:none;margin:0;padding:0;counter-reset:fbb-step}\n.fbb-action__item{display:grid;grid-template-columns:30px 1fr;column-gap:16px;row-gap:4px;align-items:center;padding:18px 0;border-top:1px solid var(--fbb-line)}\n.fbb-action__item:first-child{border-top:0}\n.fbb-action__item::before{counter-increment:fbb-step;content:counter(fbb-step);grid-row:1;grid-column:1;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--fbb-g1),var(--fbb-g2));color:var(--fbb-num);font-weight:700;font-size:14px;line-height:1}\n.fbb-action__item p{grid-row:1;grid-column:2;margin:0;color:var(--fbb-muted);font-size:16px;line-height:24px;min-width:0}\n</style>\n<aside class=\"fbb-action\">\n <ol class=\"fbb-action__list\">\n <li class=\"fbb-action__item\"><p>Use and contribute to AI incident trackers like the <a href=\"https://incidentdatabase.ai/\">AI Incident Dataset</a>.</p></li>\n <li class=\"fbb-action__item\"><p>Consider testing and calculating costs involved in running an on-prem, open source model for your AI-related activities. This might be especially important if you are working in an enterprise in a regulated industry. Tools like <a href=\"https://artificialanalysis.ai/\">Artificial Analysis</a> will let you go down the rabbit hole of testing and comparing various models.</p></li>\n <li class=\"fbb-action__item\"><p>Consider how you allocate team time to maintaining and contributing to the open source AI you rely on in your production work.</p></li>\n <li class=\"fbb-action__item\"><p>If you are building AI in Europe, <a href=\"https://aesia.digital.gob.es/en/guides\">download and review the guidelines</a> created by AESIA.</p></li>\n <li class=\"fbb-action__item\"><p>Attend sessions at <a href=\"https://digitalresilienceeurope.org/\">Digital Resilience Europe</a> as part of your <a href=\"https://www.joinfost.io/events/paris\">FOST Paris</a> participation plan ;)</p></li>\n </ol>\n</aside></div><p><i>Barcelona's Open Technology Week is an annual event co-organized by </i><a href=\"https://ajuntament.barcelona.cat/en/\"><i>Barcelona City Council</i></a><i>, </i><a href=\"https://decidim.org/\"><i>Decidim</i></a><i>, </i><a href=\"https://canodrom.barcelona/\"><i>Canòdrom – Ateneu d'Innovació Democràtica</i></a><i>, Mozilla Foundation, &nbsp;</i><a href=\"https://xnet-x.net\"><i>Xnet</i></a><i>, </i><a href=\"https://accentobert.cat/\"><i>Accent Obert</i></a><i>, &nbsp;</i><a href=\"https://4d.cat/conferencia/\"><i>4D Conference</i></a><i>, in collaboration with the </i><a href=\"https://opentechresearch.org/\"><i>Open Technology Symposium</i></a><i>.</i></p><p>For more from Sasha Costanza-Chock, check out their LinkedIn post from their MozFest attendance, held directly after the Open Technology Research Symposium. <em>(The embedded LinkedIn post is not shown in this preview copy.)</em></p>\n",
+   "toc": [
+    {
+     "id": "key-moment-of-enclosure",
+     "text": "\"Key moment of enclosure\"",
+     "level": 2
+    },
+    {
+     "id": "are-there-really-backdoors-in-chinese-open-source-ai",
+     "text": "Are there really backdoors in Chinese open source AI?",
+     "level": 2
+    },
+    {
+     "id": "enterprises-looking-at-on-prem-open-source-ai",
+     "text": "Enterprises looking at on-prem, open source AI",
+     "level": 2
+    },
+    {
+     "id": "open-source-ai-as-digital-resilience",
+     "text": "Open source AI as digital resilience",
+     "level": 2
+    },
+    {
+     "id": "open-source-ai-more-than-just-llm-choice",
+     "text": "Open source AI: More than just LLM choice",
+     "level": 2
+    },
+    {
+     "id": "open-source-ai-a-strategic-approach",
+     "text": "Open source AI: A strategic approach",
+     "level": 2
+    },
+    {
+     "id": "into-action",
+     "text": "INTO ACTION",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": 258,
+   "documentId": "olz278mhtx5xa7mt5vkrt66y",
+   "Title": "Data context is the missing layer for agentic AI",
+   "Slug": "data-context-agentic-ai",
+   "Excerpt": "An advisor that misreads context gives a wrong answer that a human can catch (maybe). An AI agent that misreads context gives a wrong action, already executed. How do you avoid this?",
+   "publishedAt": "2026-11-25T07:52:23.208Z",
+   "Is_Featured": true,
+   "Featured_Image": {
+    "url": "cms/hero-data-context-agentic-ai.jpg",
+    "alternativeText": "Kseniia Ilchenko describing the semantic layer at FOST Munich 2026"
+   },
+   "categories": [
+    {
+     "Title": "MCP & Context"
+    }
+   ],
+   "authors": {
+    "Name": "Kseniia",
+    "Lastname": "Ilchenko",
+    "Role": "Lead Product Manager AI",
+    "Company": "DataGalaxy",
+    "Avatar": {
+     "url": "cms/avatar-kseniia.jpg"
+    }
+   },
+   "readTime": "6 min read",
+   "Content": "<p>Impressive in demos. In production, it fails quietly.&nbsp;</p><p>I have seen this many times, and I guess you have too. In the demo the data is curated, the questions are predictable and a human is watching every answer. It looks like magic. Then the same thing goes to production: messy real data, nobody checking each answer. And it breaks with no error message. No crash, no red flag.&nbsp;</p><p>I see three main issues.&nbsp;</p><ul><li>The AI hallucinates: it invents a definition or a number, and we may catch it if we have some domain knowledge.&nbsp;</li><li>It misleads: the answer looks right, the meaning is wrong, and it gets trusted anyway and used for further decisions. This one scares me the most.&nbsp;</li><li>Or it stays unused: people sense they can't trust it and quietly stop using it.&nbsp;</li></ul><p>And now the model doesn't just answer, it acts. An advisor that misreads context gives a wrong answer that a human can catch (maybe). An agent that misreads context gives a wrong action, already executed.&nbsp;</p><h2>Three expensive detours</h2><p>So what do we usually do next? We cut the initiative: we quietly shelve the AI project and move on. Or we push it on users, \"just use the AI\", adoption by decree. Or we pay for a bigger, pricier model and hope it fixes things.&nbsp;</p><p>None of them touches the real problem. The problem isn't the model. It's the layer underneath. You need the boring parts everyone skipped: metadata (what the data actually means), lineage (where it comes from) and ownership (who is responsible for it).&nbsp;</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_05_33_e16c72cc3d.jpg\" alt=\"The semantic layer that gets skipped: metadata, lineage, ownership\"></p><p>We spent a decade making human decisions informed, with dashboards, governance and definitions. Then we handed decisions to models with none of it.&nbsp;</p><h2>We read intent from context every day&nbsp;</h2><p>\"The bank\": river bank or money bank? \"It's cold in here\": a fact, or \"shut the window\"? And my typical French problem, \"Plus de gâteau ?\". More cake, or no more cake? The silent \"s\" decides.&nbsp;<br>Missing context has always been expensive. In 1999 NASA lost a $125M Mars orbiter because one team used metric units and the other imperial.&nbsp;</p><p>Your company data has the same problem. Take \"active user\". For marketing it is someone who logged in once. For finance, someone who paid. For product, regular use. \"Last month\": calendar, rolling 30 days, or fiscal? Your dashboard won't say. Often we don't even think about these nuances. AI just scales the confusion.&nbsp;</p><div>\n<style>\n.fbb-pull{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-fg:#252525;--fbb-muted:#5a5a5a;margin:40px 0;padding:4px 0 4px clamp(18px,3vw,26px);position:relative;font-family:\"Inter\",inherit}\n:is([data-theme=\"dark\"],.dark) .fbb-pull{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2}\n.fbb-pull::before{content:\"\";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:2px;background:linear-gradient(180deg,var(--fbb-g1),var(--fbb-g2))}\n.fbb-pull p{margin:0;font-family:\"Outfit\",\"Inter\",sans-serif;font-size:clamp(24px,4vw,30px);line-height:1.3;font-weight:700;letter-spacing:-.3px;color:var(--fbb-fg);text-wrap:balance}\n.fbb-pull p a{color:inherit;text-decoration:underline;text-decoration-color:var(--fbb-g2);text-decoration-thickness:2px;text-underline-offset:3px;font-weight:inherit}\n</style>\n<figure class=\"fbb-pull\">\n <p>Missing context has always been expensive. In 1999, NASA lost a $125M Mars orbiter because one team used metric units and the other imperial. <a href=\"https://science.nasa.gov/mission/mars-climate-orbiter/\">NASA</a></p>\n</figure>\n</div><p>So context, concretely, is five things: meaning, lineage, ownership, business rules (how it's calculated and scoped) and trust (is it certified and up to date). That is what turns a number into an answer.</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_05_59_7dc0bc1935.jpg\" alt=\"Explanation of context: meaning, lineage, ownership, business rules, trust\"></p><h2>Where the missing layer lives</h2><p>All of that lives in a data catalog. It is the map of your data, not the data itself: an inventory of every table, field and metric. If you come from the API world, think of an API registry or an OpenAPI spec, but for your data.&nbsp;</p><p>Structured, the catalog becomes your semantic layer. You define every term, metric and rule once, in a layer that sits between raw data and whatever uses it: BI and dashboards, apps, and now AI agents.&nbsp;</p><p>Agents need it more than dashboards ever did. For a dashboard it was a convenience. A human picked the certified metric and eyeballed the result, and a bad definition gave a chart that someone would catch. An agent generates queries and picks joins on the fly, then acts on the result autonomously. For an agent the layer is a guardrail. It turns \"the agent can query anything\" into \"the agent queries the right thing\".&nbsp;</p><h2>Bring context to people&nbsp;</h2><p>Let's say you have built the semantic layer in your catalog. It's still not where decisions happen: not in the AI tools, not in daily workflows. You will never succeed in bringing people to context, so bring context to people.&nbsp;</p><p>This is where MCP comes in. The catalog sits behind an MCP server: a standard protocol, a URL and an auth token. Any agent or model reads the meaning before it answers, and gets back lineage, owner and rules too, with access control applied.&nbsp;</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_15_02_b94ee0a5d6.jpg\" alt=\"The MCP bridge that links a data catalog to an AI agent or any model\"></p><p>We tried it on our own catalog. The question: \"How many active users did we have last month?\" Without context the agent guesses a definition, usually \"logged in at least once\", and returns a confident number. It's wrong by Product's actual definition, and there is nothing to audit. With the catalog over MCP it retrieves the governed term: an active user is a user who ran at least one functional action, login alone doesn't count. It answers with the definition, owner and source. It also finds 5+ \"active\" terms and asks which one you mean.</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_14_55_8fba30f779.jpg\" alt=\"Differences between using context and a catalog over MCP vs just relying on an agent\"></p><p>Same story with calculations. We asked for the % of blocked deals in HubSpot. Without context the agent answered 20%. With context, 15.9%. The second one is right: the catalog holds the company's rule for which deals count as blocked, and the agent calculated with it. It is not a question of a better answer, it's a right or wrong answer.&nbsp;</p><h2>What works, what breaks, what teams get wrong&nbsp;</h2><p>What works: agree on definitions before using AI. Serve them at the point of use. Let the agent ask, not guess. And start with the terms people actually ask about.&nbsp;</p><p>What breaks: dumping the whole catalog into the prompt, and stale or uncertified metadata.&nbsp;</p><p>What teams get wrong: blaming the model and not the data. Cataloging everything before shipping value. Skipping ownership, so no one trusts the result.&nbsp;</p><p>In most companies data governance isn't in place yet, and AI is already at the door. Still, adding data context is what moves your AI from a toy to a tool. Better answers, safer outputs, actual adoption.&nbsp;</p><p>Give AI meaning, not just more data.&nbsp;</p><div>\n<style>\n.fbb-action{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-icon:#ff5900;--fbb-num:#fff;--fbb-card:#fcfcfa;--fbb-fg:#252525;--fbb-muted:#5a5a5a;--fbb-line:#efe4dd;--fbb-shadow:0 8px 24px rgba(17,21,37,.07);\n margin:32px 0;background:var(--fbb-card);border:1px solid var(--fbb-line);border-radius:10px;box-shadow:var(--fbb-shadow);padding:clamp(22px,4vw,34px);font-family:\"Inter\",inherit;color:var(--fbb-fg)}\n:is([data-theme=\"dark\"],.dark) .fbb-action{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-icon:#ff9a5c;--fbb-num:#111525;--fbb-card:#161d33;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2;--fbb-line:#28314f;--fbb-shadow:none}\n.fbb-action .fbb-label{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-family:\"Outfit\",\"Inter\",sans-serif;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;line-height:1;color:var(--fbb-fg)}\n.fbb-action__title{margin:0 0 6px;font-size:22px;font-weight:700;line-height:30px;letter-spacing:-.3px}\n.fbb-action__list{list-style:none;margin:0;padding:0;counter-reset:fbb-step}\n.fbb-action__item{display:grid;grid-template-columns:30px 1fr;column-gap:16px;row-gap:4px;align-items:center;padding:18px 0;border-top:1px solid var(--fbb-line)}\n.fbb-action__item:first-child{border-top:0}\n.fbb-action__item::before{counter-increment:fbb-step;content:counter(fbb-step);grid-row:1;grid-column:1;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--fbb-g1),var(--fbb-g2));color:var(--fbb-num);font-weight:700;font-size:14px;line-height:1}\n.fbb-action__item h4{grid-row:1;grid-column:2;margin:0;font-size:18px;font-weight:700;line-height:26px;min-width:0}\n</style>\n<aside class=\"fbb-action\">\n <p class=\"fbb-label\">Into Action</p>\n <h3 class=\"fbb-action__title\">Four places to start</h3>\n <ol class=\"fbb-action__list\">\n <li class=\"fbb-action__item\"><h4>Agree on definitions before using AI</h4></li>\n <li class=\"fbb-action__item\"><h4>Serve definitions at the point of use</h4></li>\n <li class=\"fbb-action__item\"><h4>Let it ask, not guess</h4></li>\n <li class=\"fbb-action__item\"><h4>Start with the terms people actually ask</h4></li>\n </ol>\n</aside>\n</div><p><br>&nbsp;</p><figure><img src=\"cms/inline-Kseniia_full_room_ce0e04629f.jpg\" alt=\"Kseniia speaking to a packed room at FOST Munich 2026\"><figcaption>Kseniia Ilchenko speaking to a full audience at FOST Munich 2026</figcaption></figure>\n",
+   "html": "<p class=\"lead\">Impressive in demos. In production, it fails quietly.&nbsp;</p><p>I have seen this many times, and I guess you have too. In the demo the data is curated, the questions are predictable and a human is watching every answer. It looks like magic. Then the same thing goes to production: messy real data, nobody checking each answer. And it breaks with no error message. No crash, no red flag.&nbsp;</p><p>I see three main issues.&nbsp;</p><ul><li>The AI hallucinates: it invents a definition or a number, and we may catch it if we have some domain knowledge.&nbsp;</li><li>It misleads: the answer looks right, the meaning is wrong, and it gets trusted anyway and used for further decisions. This one scares me the most.&nbsp;</li><li>Or it stays unused: people sense they can't trust it and quietly stop using it.&nbsp;</li></ul><p>And now the model doesn't just answer, it acts. An advisor that misreads context gives a wrong answer that a human can catch (maybe). An agent that misreads context gives a wrong action, already executed.&nbsp;</p><h2 id=\"three-expensive-detours\">Three expensive detours</h2><p>So what do we usually do next? We cut the initiative: we quietly shelve the AI project and move on. Or we push it on users, \"just use the AI\", adoption by decree. Or we pay for a bigger, pricier model and hope it fixes things.&nbsp;</p><p>None of them touches the real problem. The problem isn't the model. It's the layer underneath. You need the boring parts everyone skipped: metadata (what the data actually means), lineage (where it comes from) and ownership (who is responsible for it).&nbsp;</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_05_33_e16c72cc3d.jpg\" alt=\"The semantic layer that gets skipped: metadata, lineage, ownership\"></p><p>We spent a decade making human decisions informed, with dashboards, governance and definitions. Then we handed decisions to models with none of it.&nbsp;</p><h2 id=\"we-read-intent-from-context-every-day\">We read intent from context every day&nbsp;</h2><p>\"The bank\": river bank or money bank? \"It's cold in here\": a fact, or \"shut the window\"? And my typical French problem, \"Plus de gâteau ?\". More cake, or no more cake? The silent \"s\" decides.&nbsp;<br>Missing context has always been expensive. In 1999 NASA lost a $125M Mars orbiter because one team used metric units and the other imperial.&nbsp;</p><p>Your company data has the same problem. Take \"active user\". For marketing it is someone who logged in once. For finance, someone who paid. For product, regular use. \"Last month\": calendar, rolling 30 days, or fiscal? Your dashboard won't say. Often we don't even think about these nuances. AI just scales the confusion.&nbsp;</p><div>\n<style>\n.fbb-pull{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-fg:#252525;--fbb-muted:#5a5a5a;margin:40px 0;padding:4px 0 4px clamp(18px,3vw,26px);position:relative;font-family:\"Inter\",inherit}\n:is([data-theme=\"dark\"],.dark) .fbb-pull{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2}\n.fbb-pull::before{content:\"\";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:2px;background:linear-gradient(180deg,var(--fbb-g1),var(--fbb-g2))}\n.fbb-pull p{margin:0;font-family:\"Outfit\",\"Inter\",sans-serif;font-size:clamp(24px,4vw,30px);line-height:1.3;font-weight:700;letter-spacing:-.3px;color:var(--fbb-fg);text-wrap:balance}\n.fbb-pull p a{color:inherit;text-decoration:underline;text-decoration-color:var(--fbb-g2);text-decoration-thickness:2px;text-underline-offset:3px;font-weight:inherit}\n</style>\n<figure class=\"fbb-pull\">\n <p>Missing context has always been expensive. In 1999, NASA lost a $125M Mars orbiter because one team used metric units and the other imperial. <a href=\"https://science.nasa.gov/mission/mars-climate-orbiter/\">NASA</a></p>\n</figure>\n</div><p>So context, concretely, is five things: meaning, lineage, ownership, business rules (how it's calculated and scoped) and trust (is it certified and up to date). That is what turns a number into an answer.</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_05_59_7dc0bc1935.jpg\" alt=\"Explanation of context: meaning, lineage, ownership, business rules, trust\"></p><h2 id=\"where-the-missing-layer-lives\">Where the missing layer lives</h2><p>All of that lives in a data catalog. It is the map of your data, not the data itself: an inventory of every table, field and metric. If you come from the API world, think of an API registry or an OpenAPI spec, but for your data.&nbsp;</p><p>Structured, the catalog becomes your semantic layer. You define every term, metric and rule once, in a layer that sits between raw data and whatever uses it: BI and dashboards, apps, and now AI agents.&nbsp;</p><p>Agents need it more than dashboards ever did. For a dashboard it was a convenience. A human picked the certified metric and eyeballed the result, and a bad definition gave a chart that someone would catch. An agent generates queries and picks joins on the fly, then acts on the result autonomously. For an agent the layer is a guardrail. It turns \"the agent can query anything\" into \"the agent queries the right thing\".&nbsp;</p><h2 id=\"bring-context-to-people\">Bring context to people&nbsp;</h2><p>Let's say you have built the semantic layer in your catalog. It's still not where decisions happen: not in the AI tools, not in daily workflows. You will never succeed in bringing people to context, so bring context to people.&nbsp;</p><p>This is where MCP comes in. The catalog sits behind an MCP server: a standard protocol, a URL and an auth token. Any agent or model reads the meaning before it answers, and gets back lineage, owner and rules too, with access control applied.&nbsp;</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_15_02_b94ee0a5d6.jpg\" alt=\"The MCP bridge that links a data catalog to an AI agent or any model\"></p><p>We tried it on our own catalog. The question: \"How many active users did we have last month?\" Without context the agent guesses a definition, usually \"logged in at least once\", and returns a confident number. It's wrong by Product's actual definition, and there is nothing to audit. With the catalog over MCP it retrieves the governed term: an active user is a user who ran at least one functional action, login alone doesn't count. It answers with the definition, owner and source. It also finds 5+ \"active\" terms and asks which one you mean.</p><p><img src=\"cms/inline-Screenshot_2026_11_24_at_23_14_55_8fba30f779.jpg\" alt=\"Differences between using context and a catalog over MCP vs just relying on an agent\"></p><p>Same story with calculations. We asked for the % of blocked deals in HubSpot. Without context the agent answered 20%. With context, 15.9%. The second one is right: the catalog holds the company's rule for which deals count as blocked, and the agent calculated with it. It is not a question of a better answer, it's a right or wrong answer.&nbsp;</p><h2 id=\"what-works-what-breaks-what-teams-get-wrong\">What works, what breaks, what teams get wrong&nbsp;</h2><p>What works: agree on definitions before using AI. Serve them at the point of use. Let the agent ask, not guess. And start with the terms people actually ask about.&nbsp;</p><p>What breaks: dumping the whole catalog into the prompt, and stale or uncertified metadata.&nbsp;</p><p>What teams get wrong: blaming the model and not the data. Cataloging everything before shipping value. Skipping ownership, so no one trusts the result.&nbsp;</p><p>In most companies data governance isn't in place yet, and AI is already at the door. Still, adding data context is what moves your AI from a toy to a tool. Better answers, safer outputs, actual adoption.&nbsp;</p><p>Give AI meaning, not just more data.&nbsp;</p><div>\n<style>\n.fbb-action{--fbb-g1:#d22f1e;--fbb-g2:#f26522;--fbb-icon:#ff5900;--fbb-num:#fff;--fbb-card:#fcfcfa;--fbb-fg:#252525;--fbb-muted:#5a5a5a;--fbb-line:#efe4dd;--fbb-shadow:0 8px 24px rgba(17,21,37,.07);\n margin:32px 0;background:var(--fbb-card);border:1px solid var(--fbb-line);border-radius:10px;box-shadow:var(--fbb-shadow);padding:clamp(22px,4vw,34px);font-family:\"Inter\",inherit;color:var(--fbb-fg)}\n:is([data-theme=\"dark\"],.dark) .fbb-action{--fbb-g1:#ff6a45;--fbb-g2:#ffa066;--fbb-icon:#ff9a5c;--fbb-num:#111525;--fbb-card:#161d33;--fbb-fg:#d6dae0;--fbb-muted:#a9b0c2;--fbb-line:#28314f;--fbb-shadow:none}\n.fbb-action .fbb-label{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-family:\"Outfit\",\"Inter\",sans-serif;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;line-height:1;color:var(--fbb-fg)}\n.fbb-action__title{margin:0 0 6px;font-size:22px;font-weight:700;line-height:30px;letter-spacing:-.3px}\n.fbb-action__list{list-style:none;margin:0;padding:0;counter-reset:fbb-step}\n.fbb-action__item{display:grid;grid-template-columns:30px 1fr;column-gap:16px;row-gap:4px;align-items:center;padding:18px 0;border-top:1px solid var(--fbb-line)}\n.fbb-action__item:first-child{border-top:0}\n.fbb-action__item::before{counter-increment:fbb-step;content:counter(fbb-step);grid-row:1;grid-column:1;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--fbb-g1),var(--fbb-g2));color:var(--fbb-num);font-weight:700;font-size:14px;line-height:1}\n.fbb-action__item h4{grid-row:1;grid-column:2;margin:0;font-size:18px;font-weight:700;line-height:26px;min-width:0}\n</style>\n<aside class=\"fbb-action\">\n <p class=\"fbb-label\">Into Action</p>\n <h3 class=\"fbb-action__title\" id=\"four-places-to-start\">Four places to start</h3>\n <ol class=\"fbb-action__list\">\n <li class=\"fbb-action__item\"><h4>Agree on definitions before using AI</h4></li>\n <li class=\"fbb-action__item\"><h4>Serve definitions at the point of use</h4></li>\n <li class=\"fbb-action__item\"><h4>Let it ask, not guess</h4></li>\n <li class=\"fbb-action__item\"><h4>Start with the terms people actually ask</h4></li>\n </ol>\n</aside>\n</div><p><br>&nbsp;</p><figure><img src=\"cms/inline-Kseniia_full_room_ce0e04629f.jpg\" alt=\"Kseniia speaking to a packed room at FOST Munich 2026\"><figcaption>Kseniia Ilchenko speaking to a full audience at FOST Munich 2026</figcaption></figure>\n",
+   "toc": [
+    {
+     "id": "three-expensive-detours",
+     "text": "Three expensive detours",
+     "level": 2
+    },
+    {
+     "id": "we-read-intent-from-context-every-day",
+     "text": "We read intent from context every day",
+     "level": 2
+    },
+    {
+     "id": "where-the-missing-layer-lives",
+     "text": "Where the missing layer lives",
+     "level": 2
+    },
+    {
+     "id": "bring-context-to-people",
+     "text": "Bring context to people",
+     "level": 2
+    },
+    {
+     "id": "what-works-what-breaks-what-teams-get-wrong",
+     "text": "What works, what breaks, what teams get wrong",
+     "level": 2
+    },
+    {
+     "id": "four-places-to-start",
+     "text": "Four places to start",
+     "level": 3
+    }
+   ]
+  }
+ ],
+ "industries": [
+  {
+   "id": 15,
+   "documentId": "emqi1091y46g0zch4n97n6op",
+   "title": "Sector deep dive: Banking and finance",
+   "Slug": "sector-deep-dive-banking-and-finance",
+   "Excerpt": "API infrastructure has become the backbone for modern, digital banking, and has enabled financial services to enter markets and compete. The banking and finance industry is estimated to account for 5% of all global API traffic.",
+   "publishedAt": "2026-11-03T19:51:47.881Z",
+   "Is_Featured": false,
+   "Featured_Image": {
+    "url": "cms/card-sector-deep-dive-banking-and-finance.jpg"
+   },
+   "categories": [],
+   "authors": {
+    "Name": "FOST",
+    "Lastname": "Team"
+   },
+   "readTime": "3 min read"
+  }
+ ],
+ "videos": [
+  {
+   "id": 26,
+   "Title": "Thoughts on the Future of Software: Alex Williams on the rise of the prosumer builder",
+   "Video_url": "https://youtu.be/gWID5QgORlY",
+   "thumbnailUrl": "cms/video-26.jpg"
+  },
+  {
+   "id": 22,
+   "Title": "Solving software chaos with Niha Kargudri",
+   "Video_url": "https://youtu.be/4Da_McbVb_0",
+   "thumbnailUrl": "cms/video-22.jpg"
+  },
+  {
+   "id": 21,
+   "Title": "The API Evangelist explains... MCP vs API?",
+   "Video_url": "https://youtu.be/1kSxiST44n0",
+   "thumbnailUrl": "cms/video-21.jpg"
+  },
+  {
+   "id": 14,
+   "Title": "Explaining GraphQL to my non-technical spouse",
+   "Video_url": "https://youtu.be/4R_HVQnvhjs",
+   "thumbnailUrl": "cms/video-14.jpg"
+  },
+  {
+   "id": 10,
+   "Title": "The Opportunity Dumbbell: Greg Kliewer and Jamie Beach at FOST Toronto 2026",
+   "Video_url": "https://youtu.be/DjMXiKZXdGY",
+   "thumbnailUrl": "cms/video-10.jpg"
+  },
+  {
+   "id": 8,
+   "Title": "FOST New York 2026 - The Execution Layer: Building APIs for the Agentic Era",
+   "Video_url": "https://youtu.be/XIYg4gOJmOw",
+   "thumbnailUrl": "cms/video-8.jpg"
+  },
+  {
+   "id": 6,
+   "Title": "FOST Singapore 2026 - The Execution Layer: Building APIs for the Agentic Era",
+   "Video_url": "https://youtu.be/V2uQJYTGo5o",
+   "thumbnailUrl": "cms/video-6.jpg"
+  },
+  {
+   "id": 4,
+   "Title": "FOST Munich 2026 - The Industrial Nervous System: Autonomous with Agentic APIs",
+   "Video_url": "https://youtu.be/pYp5mDzQ3js",
+   "thumbnailUrl": "cms/video-4.jpg"
+  },
+  {
+   "id": 2,
+   "Title": "FOST Amsterdam 2026 - Sovereign Intelligence: APIs for a Human-Centric Private and Public Sector",
+   "Video_url": "https://youtu.be/-yT7qFiSsws",
+   "thumbnailUrl": "cms/video-2.jpg"
+  }
+ ],
+ "events": [
+  {
+   "id": 18,
+   "Title": "Munich",
+   "Date": "2026-06-01",
+   "Event_url": "https://joinfost.io/events/munich",
+   "Background_image": {
+    "url": "cms/event-18.jpg"
+   }
+  },
+  {
+   "id": 17,
+   "Title": "Singapore",
+   "Date": "2027-04-13",
+   "Event_url": "https://joinfost.io/events/singapore",
+   "Background_image": {
+    "url": "cms/event-17.jpg"
+   }
+  },
+  {
+   "id": 15,
+   "Title": "New York",
+   "Date": "2026-05-26",
+   "Event_url": "https://joinfost.io/events/new-york",
+   "Background_image": {
+    "url": "cms/event-15.jpg"
+   }
+  },
+  {
+   "id": 13,
+   "Title": "Amsterdam",
+   "Date": "2027-06-01",
+   "Event_url": "https://joinfost.io/events/amsterdam",
+   "Background_image": {
+    "url": "cms/event-13.jpg"
+   }
+  },
+  {
+   "id": 9,
+   "Title": "FOST Australia",
+   "Date": "2026-10-28",
+   "Event_url": "https://joinfost.io/events/australia",
+   "Background_image": {
+    "url": "cms/event-9.jpg"
+   }
+  },
+  {
+   "id": 7,
+   "Title": "FOST India",
+   "Date": "2026-08-19",
+   "Event_url": "https://www.apidays.global/events/india",
+   "Background_image": {
+    "url": "cms/event-7.jpg"
+   }
+  },
+  {
+   "id": 6,
+   "Title": "FOST London",
+   "Date": "2026-09-30",
+   "Event_url": "https://joinfost.io/events/london",
+   "Background_image": {
+    "url": "cms/event-6.jpg"
+   }
+  },
+  {
+   "id": 4,
+   "Title": "FOST Toronto",
+   "Date": "2026-09-09",
+   "Event_url": "https://joinfost.io/events/toronto",
+   "Background_image": {
+    "url": "cms/event-4.jpg"
+   }
+  }
+ ],
+ "categories": [
+  {
+   "Title": "Generative AI & LLM",
+   "Heading": "Explore the latest ideas, insights, and innovations shaping Generative AI and Large Language Models.",
+   "Description": "",
+   "Ads": [
+    {
+     "Title": "GenerationAI",
+     "LinkURL": "https://joinfost.io",
+     "Image": {
+      "url": "cms/logo-genai.png"
+     }
+    },
+    {
+     "Title": "LaunchAny",
+     "LinkURL": "https://launchany.com",
+     "Image": {
+      "url": "cms/logo-launchany.png"
+     }
+    }
+   ]
+  },
+  {
+   "Title": "AI & API Security",
+   "Heading": "Explore the latest ideas, insights, and innovations shaping AI and APIs.",
+   "Description": "",
+   "Ads": [
+    {
+     "Title": "apidays",
+     "LinkURL": "https://apidays.global/",
+     "Image": {
+      "url": "cms/logo-apidays-dark.png"
+     }
+    },
+    {
+     "Title": "Treblle",
+     "LinkURL": "https://treblle.com",
+     "Image": {
+      "url": "cms/logo-treblle.png"
+     }
+    }
+   ]
+  },
+  {
+   "Title": "API Strategy & Practice",
+   "Heading": "",
+   "Description": "Everything you need to know to: Increase revenue through direct monetization and through partner development, Reduce operational and infrastructure costs, Meet the needs of internal, external and agent consumers of your APIs, Manage your API infrastructure, Build successful API and platform engineering teams.",
+   "Ads": [
+    {
+     "Title": "IN-PERSON AT FOST",
+     "LinkURL": "https://apidays.global/",
+     "Image": {
+      "url": "cms/logo-apidays-dark.png"
+     }
+    }
+   ]
+  }
+ ],
+ "homeAds": [
+  {
+   "documentId": "kkdmvp0whglh79851bknbksj",
+   "Title": "Mike Amundsen large animated",
+   "Ad_url": "https://digitalswag.joinfost.io/offers/apimasters/928d520d-9219-42b9-9843-f875df5ecd75/designing-and-implementing-api-systems",
+   "Priority": 1,
+   "Image": {
+    "url": "cms/ad-kkdmvp0whglh79851bknbksj.jpg"
+   }
+  }
+ ],
+ "postAds": [
+  {
+   "documentId": "kn0rxfqwaq0ejkd9xxbm6tna",
+   "Title": "FOST Swag JSON Schema",
+   "Ad_url": "https://digitalswag.joinfost.io/offers/apimasters/360e7db2-c13e-454c-92e5-ea59e6072f59/json-schema-for-openapi",
+   "Priority": 1,
+   "Image": {
+    "url": "cms/ad-kn0rxfqwaq0ejkd9xxbm6tna.jpg"
+   }
+  },
+  {
+   "documentId": "mma6t794894pcc0mzaepv9yj",
+   "Title": "AI Enabled API Lifecycle",
+   "Ad_url": "https://www.apidays.global/report-download/the-ai-enabled-api-lifecycle-2026",
+   "Priority": 1,
+   "Image": {
+    "url": "cms/ad-mma6t794894pcc0mzaepv9yj.jpg"
+   }
+  },
+  {
+   "documentId": "xs90gqemffnv1zcnv9k4pdac",
+   "Title": "Jentic animated square",
+   "Ad_url": "https://jentic.com/report/enterprise-ai-disconnects",
+   "Priority": 1,
+   "Image": {
+    "url": "cms/ad-xs90gqemffnv1zcnv9k4pdac.jpg"
+   }
+  }
+ ]
+}

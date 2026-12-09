@@ -230,9 +230,22 @@ const getEvents = async () => {
   return posts?.data
 }
 
-const getRelatedPosts = async () => {
+/**
+ * Articles related to `slug`: same category first, never the article itself.
+ * (The old query string contained pasted JavaScript and always returned the
+ * two newest posts.)
+ */
+const getRelatedPosts = async (slug: string, category?: string) => {
+  const params = new URLSearchParams()
+  params.append("sort", "publishedAt:desc")
+  params.append("filters[Slug][$ne]", slug)
+  if (category) params.append("filters[categories][Title][$eq]", category)
+  params.append("pagination[pageSize]", "2")
+  params.append("pagination[page]", "1")
+  params.append("populate", "*")
+
   const response = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}/posts?sort(() => 0.5 - Math.random()).slice(0, 2)&pagination[pageSize]=2&pagination[page]=1&populate=*`,
+    `${process.env.NEXT_PUBLIC_API_URL}/posts?${params.toString()}`,
   )
   const posts = await response.json()
 

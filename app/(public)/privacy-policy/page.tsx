@@ -14,11 +14,11 @@ export default async function page() {
 
   return (
     <section className="">
-      <div className="mx-auto max-w-screen-xl py-10">
+      <div className="container-page pt-block pb-section">
         <div
           dangerouslySetInnerHTML={{ __html: data.Content }}
           id="post-content"
-          className="mt-10 article"
+          className="mt-block article"
         />
       </div>
     </section>

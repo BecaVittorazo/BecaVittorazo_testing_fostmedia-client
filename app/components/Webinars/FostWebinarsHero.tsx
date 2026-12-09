@@ -142,7 +142,7 @@ export default function FostWebinarBanner({
             href={ctaHref}
             target="_blank"
             rel="noopener noreferrer"
-            className={`inline-flex items-center text-2xl justify-center px-7 py-5  font-semibold text-white transition-opacity hover:opacity-90 read-story-btn-blog-bg`}
+            className={`inline-flex items-center text-2xl justify-center px-7 py-5  font-semibold text-white transition-opacity hover:opacity-90 rounded-full bg-brand-gradient`}
           >
             {ctaLabel}
             <span aria-hidden="true">→</span>

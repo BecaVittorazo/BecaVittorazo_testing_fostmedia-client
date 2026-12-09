@@ -47,10 +47,8 @@ export default function ThemeToggle({
       onClick={toggle}
       aria-label={`Switch to ${next} mode`}
       title={`Switch to ${next} mode`}
-      className={`inline-flex items-center justify-center w-10 h-10 rounded-lg border hover:border-[#F65B06] transition-colors cursor-pointer ${
-        variant === "onDark"
-          ? "border-[#393939] text-white"
-          : "border-gray-300 text-[#111525] dark:border-[#2a2f45] dark:text-white"
+      className={`focus-ring inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-control border transition-colors hover:border-brand ${
+        variant === "onDark" ? "border-white/30 text-on-ink" : "border-border text-fg"
       }`}
     >
       {theme === "dark" ? <FiSun size={18} /> : <FiMoon size={18} />}

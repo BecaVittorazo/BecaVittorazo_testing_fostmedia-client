@@ -26,5 +26,20 @@ export function addHeadingIds(html: string): { html: string; toc: TocItem[] } {
     toc.push({ id, text, level: tagLevel - topLevel + 2 })
   })
 
+  // Drop blank paragraphs at the very start (CMS editors often leave one),
+  // so the gap under the hero image is always the `block` spacing.
+  let first = $.root().children().first()
+  while (first.is("p") && first.text().replace(/ /g, "").trim() === "" && !first.find("img, iframe, video").length) {
+    const next = first.next()
+    first.remove()
+    first = next
+  }
+
+  // Mark the first non-empty paragraph as the lead (styled by `.article .lead`).
+  $("p")
+    .filter((_, el) => $(el).text().trim() !== "")
+    .first()
+    .addClass("lead")
+
   return { html: $.html(), toc }
 }

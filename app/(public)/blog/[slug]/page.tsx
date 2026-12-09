@@ -6,7 +6,9 @@ import createShareMetadata from "@/lib/metadata"
 import { addHeadingIds } from "@/lib/toc"
 import { articleJsonLd, authorName } from "@/lib/structuredData"
 import JsonLd from "@/app/components/JsonLd"
-import BlogPosts from "./BlogPosts"
+import { ArticleLayout } from "@/app/components/sections/ArticleLayout"
+import { toAd, toAuthor, type Ad } from "@/lib/content"
+import calculateReadTime from "@/utils/calculateReadTime"
 
 interface PageProps {
   params: Promise<{
@@ -69,7 +71,22 @@ export default async function Page({ params }: PageProps) {
           breadcrumb: { name: "Blog", path: "/blog" },
         })}
       />
-      <BlogPosts post={post} html={html} toc={toc} />
+      <ArticleLayout
+        article={{
+          section: "blog",
+          slug,
+          title: post.Title || post.title || "FOST",
+          html,
+          toc,
+          categories: (post.categories ?? []).map((c: { Title: string }) => c.Title),
+          author: toAuthor(post.authors),
+          readTime: calculateReadTime(post.Content),
+          publishedAt: post.publishedAt,
+          imageUrl: post.Featured_Image?.url,
+          imageAlt: post.Featured_Image?.alternativeText,
+          ads: (post.Ads ?? []).map(toAd).filter((a: Ad | null): a is Ad => !!a),
+        }}
+      />
     </>
   )
 }
